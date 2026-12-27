@@ -61,6 +61,11 @@ def separacion_variables_entrenamiento(nombre_archivo, features, target, variabl
     
     if target == COLUMNA:
         df = añadir_variacion(df)
+    return separar_dataframe(df, features, target, variables_pais, devolver_folds=devolver_folds)
+
+
+def separar_dataframe(df, features, target, variables_pais, *, devolver_folds=False):
+    """Aplica las mismas particiones a datos ya preparados en memoria."""
     # 1. Preparación: conservar juntos todos los países del mismo mes.
     datos = df[['Fecha'] + variables_pais + [target]].copy()
     datos['Fecha'] = pd.to_datetime(datos['Fecha'], dayfirst=True, errors='coerce')
