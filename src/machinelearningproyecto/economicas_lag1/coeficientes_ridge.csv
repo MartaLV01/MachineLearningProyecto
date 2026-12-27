@@ -1,0 +1,11 @@
+objetivo,variable,coeficiente_por_desviacion
+Rendimiento cupon 0,"Títulos públicos (% PIB, mensual)_lag1",0.0138056323762
+Rendimiento cupon 0,Euríbor 12M (% anual)_lag1,0.0794424155349
+Rendimiento cupon 0,Inflación HICP interanual (%)_lag1,0.0658024889799
+Rendimiento cupon 0,IPP país (2021=100)_lag1,-0.0166725996671
+Rendimiento cupon 0,Rendimiento cupon 0 mes anterior,1.55028881857
+Bono soberano 10 años (% anual),"Títulos públicos (% PIB, mensual)_lag1",0.00350404870189
+Bono soberano 10 años (% anual),Euríbor 12M (% anual)_lag1,-0.0434454336889
+Bono soberano 10 años (% anual),Inflación HICP interanual (%)_lag1,0.0602991461427
+Bono soberano 10 años (% anual),IPP país (2021=100)_lag1,0.0703257150606
+Bono soberano 10 años (% anual),Bono soberano 10 años mes anterior,1.75089744038

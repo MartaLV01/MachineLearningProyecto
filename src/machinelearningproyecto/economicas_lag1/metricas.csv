@@ -1,217 +1,29 @@
-objetivo,modelo,grupo,conjunto,periodo,n,RMSE,MAE,R2
-Rendimiento cupon 0,LinearRegression,2Var,train,t,1255,0.299572829,0.102909690,0.968798075
-Rendimiento cupon 0,LinearRegression,2Var,validacion,t,433,0.501469623,0.242385832,0.942706726
-Rendimiento cupon 0,LinearRegression,2Var,test,t,461,0.280324795,0.189531634,0.965909350
-Rendimiento cupon 0,LinearRegression,2Var,train,t-1,1255,0.300266945,0.102615410,0.968653317
-Rendimiento cupon 0,LinearRegression,2Var,validacion,t-1,433,0.505061811,0.250928953,0.941882966
-Rendimiento cupon 0,LinearRegression,2Var,test,t-1,461,0.283053918,0.193237901,0.965242335
-Rendimiento cupon 0,RandomForest,2Var,train,t,1255,0.266064744,0.108049952,0.975387756
-Rendimiento cupon 0,RandomForest,2Var,validacion,t,433,0.583687306,0.236342745,0.922379779
-Rendimiento cupon 0,RandomForest,2Var,test,t,461,0.350978240,0.239576509,0.946559239
-Rendimiento cupon 0,RandomForest,2Var,train,t-1,1255,0.266719368,0.108901230,0.975266496
-Rendimiento cupon 0,RandomForest,2Var,validacion,t-1,433,0.585242394,0.237606865,0.921965629
-Rendimiento cupon 0,RandomForest,2Var,test,t-1,461,0.351376989,0.233985882,0.946437741
-Rendimiento BCE,Model_Tree,2Var,train,t,1255,0.921449065,0.487563422,0.704798059
-Rendimiento BCE,Model_Tree,2Var,validacion,t,433,2.309929838,1.938607643,-0.215659522
-Rendimiento BCE,Model_Tree,2Var,test,t,461,2.599118221,2.233112653,-1.930652451
-Rendimiento BCE,Model_Tree,2Var,train,t-1,1255,0.914437497,0.485126128,0.709273517
-Rendimiento BCE,Model_Tree,2Var,validacion,t-1,433,2.224172605,1.863766781,-0.127071202
-Rendimiento BCE,Model_Tree,2Var,test,t-1,461,2.611615135,2.217508803,-1.958902154
-Rendimiento BCE,Ridge,2Var,train,t,1255,1.542353846,0.996738277,0.172925590
-Rendimiento BCE,Ridge,2Var,validacion,t,433,2.320142617,1.934691574,-0.226432756
-Rendimiento BCE,Ridge,2Var,test,t,461,1.708866464,1.345328630,-0.266859650
-Rendimiento BCE,Ridge,2Var,train,t-1,1255,1.532450763,0.981338762,0.183512385
-Rendimiento BCE,Ridge,2Var,validacion,t-1,433,2.248013421,1.847727323,-0.151362758
-Rendimiento BCE,Ridge,2Var,test,t-1,461,1.668561525,1.301511989,-0.207804659
-Rendimiento BCE,ArbolPodado,2Var,train,t,1255,0.706073655,0.484751488,0.826668874
-Rendimiento BCE,ArbolPodado,2Var,validacion,t,433,3.026151783,2.348141349,-1.086391443
-Rendimiento BCE,ArbolPodado,2Var,test,t,461,2.586469628,2.245416434,-1.902197851
-Rendimiento BCE,ArbolPodado,2Var,train,t-1,1255,0.707340887,0.481498198,0.826046141
-Rendimiento BCE,ArbolPodado,2Var,validacion,t-1,433,3.020157936,2.253977944,-1.078134668
-Rendimiento BCE,ArbolPodado,2Var,test,t-1,461,3.100260823,2.549850906,-3.169737494
-Variación mensual Rendimiento BCE (%),LinearRegression,2Var,train,t,1255,268.706562773,50.959962591,0.003581005
-Variación mensual Rendimiento BCE (%),LinearRegression,2Var,validacion,t,433,569.951719668,46.603971944,-0.000426059
-Variación mensual Rendimiento BCE (%),LinearRegression,2Var,test,t,461,67.075962577,22.335313561,-0.096728682
-Variación mensual Rendimiento BCE (%),LinearRegression,2Var,train,t-1,1255,268.644060971,51.426540141,0.004044490
-Variación mensual Rendimiento BCE (%),LinearRegression,2Var,validacion,t-1,433,569.831596317,49.971494090,-0.000004403
-Variación mensual Rendimiento BCE (%),LinearRegression,2Var,test,t-1,461,67.364480454,23.675480750,-0.106183824
-Variación mensual Rendimiento BCE (%),DecisionTree,2Var,train,t,1255,0.000000000,0.000000000,1.000000000
-Variación mensual Rendimiento BCE (%),DecisionTree,2Var,validacion,t,433,657.863291994,104.486023553,-0.332846595
-Variación mensual Rendimiento BCE (%),DecisionTree,2Var,test,t,461,476.272489700,184.560590555,-54.293791097
-Variación mensual Rendimiento BCE (%),DecisionTree,2Var,train,t-1,1255,0.000000000,0.000000000,1.000000000
-Variación mensual Rendimiento BCE (%),DecisionTree,2Var,validacion,t-1,433,573.810765847,54.840793056,-0.014019352
-Variación mensual Rendimiento BCE (%),DecisionTree,2Var,test,t-1,461,638.578728475,219.814856190,-98.401804768
-Variación mensual Rendimiento BCE (%),Ridge,2Var,train,t,1255,268.706563142,50.952429808,0.003581002
-Variación mensual Rendimiento BCE (%),Ridge,2Var,validacion,t,433,569.951878445,46.590761674,-0.000426617
-Variación mensual Rendimiento BCE (%),Ridge,2Var,test,t,461,67.071402700,22.324884106,-0.096579575
-Variación mensual Rendimiento BCE (%),Ridge,2Var,train,t-1,1255,268.644061386,51.418483754,0.004044487
-Variación mensual Rendimiento BCE (%),Ridge,2Var,validacion,t-1,433,569.831735488,49.955273231,-0.000004891
-Variación mensual Rendimiento BCE (%),Ridge,2Var,test,t-1,461,67.359335411,23.663819655,-0.106014858
-Variación mensual Rendimiento BCE (%),ArbolPodado,2Var,train,t,1255,0.806430698,0.393054818,0.999991025
-Variación mensual Rendimiento BCE (%),ArbolPodado,2Var,validacion,t,433,657.861225495,104.502599921,-0.332838222
-Variación mensual Rendimiento BCE (%),ArbolPodado,2Var,test,t,461,476.276227984,184.546793055,-54.294659107
-Variación mensual Rendimiento BCE (%),ArbolPodado,2Var,train,t-1,1255,0.834311313,0.405196962,0.999990394
-Variación mensual Rendimiento BCE (%),ArbolPodado,2Var,validacion,t-1,433,573.810468567,54.832422432,-0.014018302
-Variación mensual Rendimiento BCE (%),ArbolPodado,2Var,test,t-1,461,638.577733056,219.827793616,-98.401494872
-Rendimiento cupon 0,LinearRegression,4Var_Inflacion,train,t,1255,0.298025467,0.106865165,0.969119573
-Rendimiento cupon 0,LinearRegression,4Var_Inflacion,validacion,t,433,0.487998976,0.204825551,0.945743447
-Rendimiento cupon 0,LinearRegression,4Var_Inflacion,test,t,461,0.263747306,0.161862470,0.969822149
-Rendimiento cupon 0,LinearRegression,4Var_Inflacion,train,t-1,1255,0.298153980,0.106478924,0.969092935
-Rendimiento cupon 0,LinearRegression,4Var_Inflacion,validacion,t-1,433,0.486028898,0.198175410,0.946180636
-Rendimiento cupon 0,LinearRegression,4Var_Inflacion,test,t-1,461,0.259160701,0.153140958,0.970862617
-Rendimiento cupon 0,RandomForest,4Var_Inflacion,train,t,1255,0.187036661,0.093247052,0.987837299
-Rendimiento cupon 0,RandomForest,4Var_Inflacion,validacion,t,433,0.554663623,0.274902507,0.929907146
-Rendimiento cupon 0,RandomForest,4Var_Inflacion,test,t,461,0.481373198,0.284295717,0.899474542
-Rendimiento cupon 0,RandomForest,4Var_Inflacion,train,t-1,1255,0.192373679,0.095011439,0.987133280
-Rendimiento cupon 0,RandomForest,4Var_Inflacion,validacion,t-1,433,0.538532148,0.256760666,0.933924928
-Rendimiento cupon 0,RandomForest,4Var_Inflacion,test,t-1,461,0.363769015,0.240851844,0.942593158
-Rendimiento BCE,Model_Tree,4Var_Inflacion,train,t,1255,0.601118536,0.264424093,0.874369010
-Rendimiento BCE,Model_Tree,4Var_Inflacion,validacion,t,433,2.659131683,2.102989246,-0.610994537
-Rendimiento BCE,Model_Tree,4Var_Inflacion,test,t,461,2.309509868,1.979324126,-1.313938940
-Rendimiento BCE,Model_Tree,4Var_Inflacion,train,t-1,1255,0.606714135,0.286922034,0.872019215
-Rendimiento BCE,Model_Tree,4Var_Inflacion,validacion,t-1,433,2.281494141,1.828031894,-0.185913722
-Rendimiento BCE,Model_Tree,4Var_Inflacion,test,t-1,461,2.269683265,1.813048586,-1.234821090
-Rendimiento BCE,Ridge,4Var_Inflacion,train,t,1255,1.511858852,0.952820170,0.205307643
-Rendimiento BCE,Ridge,4Var_Inflacion,validacion,t,433,2.707647817,2.186443891,-0.670316336
-Rendimiento BCE,Ridge,4Var_Inflacion,test,t,461,2.224197516,1.727562159,-1.146144468
-Rendimiento BCE,Ridge,4Var_Inflacion,train,t-1,1255,1.494997963,0.933507636,0.222934292
-Rendimiento BCE,Ridge,4Var_Inflacion,validacion,t-1,433,2.659397669,2.140594034,-0.611316840
-Rendimiento BCE,Ridge,4Var_Inflacion,test,t-1,461,2.241262876,1.740632122,-1.179203790
-Rendimiento BCE,ArbolPodado,4Var_Inflacion,train,t,1255,0.574316297,0.388347186,0.885322340
-Rendimiento BCE,ArbolPodado,4Var_Inflacion,validacion,t,433,2.527868169,2.092232272,-0.455872093
-Rendimiento BCE,ArbolPodado,4Var_Inflacion,test,t,461,2.343499670,1.993700303,-1.382550111
-Rendimiento BCE,ArbolPodado,4Var_Inflacion,train,t-1,1255,0.604121616,0.407844466,0.873110615
-Rendimiento BCE,ArbolPodado,4Var_Inflacion,validacion,t-1,433,2.456654741,1.973281721,-0.374999778
-Rendimiento BCE,ArbolPodado,4Var_Inflacion,test,t-1,461,2.460372717,2.137153856,-1.626116904
-Variación mensual Rendimiento BCE (%),LinearRegression,4Var_Inflacion,train,t,1255,268.660532944,51.543732088,0.003922351
-Variación mensual Rendimiento BCE (%),LinearRegression,4Var_Inflacion,validacion,t,433,570.392559658,42.895434560,-0.001974255
-Variación mensual Rendimiento BCE (%),LinearRegression,4Var_Inflacion,test,t,461,67.170650296,19.907323280,-0.099827260
-Variación mensual Rendimiento BCE (%),LinearRegression,4Var_Inflacion,train,t-1,1255,268.531003753,52.504460934,0.004882597
-Variación mensual Rendimiento BCE (%),LinearRegression,4Var_Inflacion,validacion,t-1,433,570.540601050,44.496588973,-0.002494433
-Variación mensual Rendimiento BCE (%),LinearRegression,4Var_Inflacion,test,t-1,461,68.204972139,22.317543781,-0.133959244
-Variación mensual Rendimiento BCE (%),DecisionTree,4Var_Inflacion,train,t,1255,0.000000000,0.000000000,1.000000000
-Variación mensual Rendimiento BCE (%),DecisionTree,4Var_Inflacion,validacion,t,433,660.536848517,95.623916747,-0.343701986
-Variación mensual Rendimiento BCE (%),DecisionTree,4Var_Inflacion,test,t,461,477.264292424,120.148844302,-54.524321453
-Variación mensual Rendimiento BCE (%),DecisionTree,4Var_Inflacion,train,t-1,1255,0.000000000,0.000000000,1.000000000
-Variación mensual Rendimiento BCE (%),DecisionTree,4Var_Inflacion,validacion,t-1,433,687.463956254,120.093598390,-0.455488321
-Variación mensual Rendimiento BCE (%),DecisionTree,4Var_Inflacion,test,t-1,461,803.118609929,346.275114049,-156.226140289
-Variación mensual Rendimiento BCE (%),Ridge,4Var_Inflacion,train,t,1255,268.660534469,51.532016982,0.003922340
-Variación mensual Rendimiento BCE (%),Ridge,4Var_Inflacion,validacion,t,433,570.388863983,42.883968879,-0.001961271
-Variación mensual Rendimiento BCE (%),Ridge,4Var_Inflacion,test,t,461,67.160923957,19.889403891,-0.099508772
-Variación mensual Rendimiento BCE (%),Ridge,4Var_Inflacion,train,t-1,1255,268.531007493,52.488524590,0.004882569
-Variación mensual Rendimiento BCE (%),Ridge,4Var_Inflacion,validacion,t-1,433,570.534364171,44.465610248,-0.002472516
-Variación mensual Rendimiento BCE (%),Ridge,4Var_Inflacion,test,t-1,461,68.180475769,22.266109652,-0.133144849
-Variación mensual Rendimiento BCE (%),ArbolPodado,4Var_Inflacion,train,t,1255,0.844525067,0.433390148,0.999990157
-Variación mensual Rendimiento BCE (%),ArbolPodado,4Var_Inflacion,validacion,t,433,660.537437453,95.630971782,-0.343704382
-Variación mensual Rendimiento BCE (%),ArbolPodado,4Var_Inflacion,test,t,461,477.267471395,120.189804643,-54.525061131
-Variación mensual Rendimiento BCE (%),ArbolPodado,4Var_Inflacion,train,t-1,1255,0.852660055,0.441543063,0.999989967
-Variación mensual Rendimiento BCE (%),ArbolPodado,4Var_Inflacion,validacion,t-1,433,687.464924200,120.161310011,-0.455492420
-Variación mensual Rendimiento BCE (%),ArbolPodado,4Var_Inflacion,test,t-1,461,803.121184349,346.325845531,-156.227148277
-Rendimiento cupon 0,LinearRegression,4Var_Produccion,train,t,1255,0.299362484,0.103978697,0.968841877
-Rendimiento cupon 0,LinearRegression,4Var_Produccion,validacion,t,433,0.501513496,0.242142431,0.942696701
-Rendimiento cupon 0,LinearRegression,4Var_Produccion,test,t,461,0.280363626,0.190264577,0.965899905
-Rendimiento cupon 0,LinearRegression,4Var_Produccion,train,t-1,1255,0.299836564,0.104896686,0.968743113
-Rendimiento cupon 0,LinearRegression,4Var_Produccion,validacion,t-1,433,0.504722575,0.249716955,0.941961011
-Rendimiento cupon 0,LinearRegression,4Var_Produccion,test,t-1,461,0.282795627,0.193874017,0.965305740
-Rendimiento cupon 0,RandomForest,4Var_Produccion,train,t,1255,0.244254041,0.088855486,0.979257550
-Rendimiento cupon 0,RandomForest,4Var_Produccion,validacion,t,433,0.579568784,0.232262573,0.923471298
-Rendimiento cupon 0,RandomForest,4Var_Produccion,test,t,461,0.349941930,0.245858070,0.946874355
-Rendimiento cupon 0,RandomForest,4Var_Produccion,train,t-1,1255,0.252654389,0.089920718,0.977806273
-Rendimiento cupon 0,RandomForest,4Var_Produccion,validacion,t-1,433,0.581753623,0.238048936,0.922893219
-Rendimiento cupon 0,RandomForest,4Var_Produccion,test,t-1,461,0.344368458,0.239731381,0.948553127
-Rendimiento BCE,Model_Tree,4Var_Produccion,train,t,1255,1.045980892,0.651201097,0.619614421
-Rendimiento BCE,Model_Tree,4Var_Produccion,validacion,t,433,2.319154385,1.993336888,-0.225388215
-Rendimiento BCE,Model_Tree,4Var_Produccion,test,t,461,2.364482096,1.699709210,-1.425405232
-Rendimiento BCE,Model_Tree,4Var_Produccion,train,t-1,1255,1.121603909,0.667201178,0.562623373
-Rendimiento BCE,Model_Tree,4Var_Produccion,validacion,t-1,433,2.438169916,2.116609714,-0.354385561
-Rendimiento BCE,Model_Tree,4Var_Produccion,test,t-1,461,2.041556742,1.631492394,-0.808152934
-Rendimiento BCE,Ridge,4Var_Produccion,train,t,1255,1.537989160,0.983319595,0.177600020
-Rendimiento BCE,Ridge,4Var_Produccion,validacion,t,433,2.310227615,1.928125397,-0.215972967
-Rendimiento BCE,Ridge,4Var_Produccion,test,t,461,1.689333307,1.328838969,-0.238063556
-Rendimiento BCE,Ridge,4Var_Produccion,train,t-1,1255,1.527693693,0.966989816,0.188573638
-Rendimiento BCE,Ridge,4Var_Produccion,validacion,t-1,433,2.238226122,1.842617093,-0.141359080
-Rendimiento BCE,Ridge,4Var_Produccion,test,t-1,461,1.648366232,1.284582820,-0.178744470
-Rendimiento BCE,ArbolPodado,4Var_Produccion,train,t,1255,0.565041316,0.376412329,0.888996429
-Rendimiento BCE,ArbolPodado,4Var_Produccion,validacion,t,433,2.353810891,1.826047778,-0.262285270
-Rendimiento BCE,ArbolPodado,4Var_Produccion,test,t,461,2.773379458,2.114116598,-2.336805090
-Rendimiento BCE,ArbolPodado,4Var_Produccion,train,t-1,1255,0.556664204,0.371026162,0.892263433
-Rendimiento BCE,ArbolPodado,4Var_Produccion,validacion,t-1,433,2.596531278,1.935744148,-0.536036358
-Rendimiento BCE,ArbolPodado,4Var_Produccion,test,t-1,461,2.819841266,2.250914304,-2.449543087
-Variación mensual Rendimiento BCE (%),LinearRegression,4Var_Produccion,train,t,1255,268.617908101,51.892775182,0.004238396
-Variación mensual Rendimiento BCE (%),LinearRegression,4Var_Produccion,validacion,t,433,569.877070182,46.190732374,-0.000164015
-Variación mensual Rendimiento BCE (%),LinearRegression,4Var_Produccion,test,t,461,67.204162535,21.491627474,-0.100924968
-Variación mensual Rendimiento BCE (%),LinearRegression,4Var_Produccion,train,t-1,1255,268.546029034,52.394486310,0.004771233
-Variación mensual Rendimiento BCE (%),LinearRegression,4Var_Produccion,validacion,t-1,433,569.766290854,49.800260215,0.000224795
-Variación mensual Rendimiento BCE (%),LinearRegression,4Var_Produccion,test,t-1,461,67.472067323,22.728389363,-0.109719987
-Variación mensual Rendimiento BCE (%),DecisionTree,4Var_Produccion,train,t,1255,0.000000000,0.000000000,1.000000000
-Variación mensual Rendimiento BCE (%),DecisionTree,4Var_Produccion,validacion,t,433,582.564783764,72.996018416,-0.045194979
-Variación mensual Rendimiento BCE (%),DecisionTree,4Var_Produccion,test,t,461,321.704686052,139.735023649,-24.227844658
-Variación mensual Rendimiento BCE (%),DecisionTree,4Var_Produccion,train,t-1,1255,0.000000000,0.000000000,1.000000000
-Variación mensual Rendimiento BCE (%),DecisionTree,4Var_Produccion,validacion,t-1,433,815.032594239,130.069058009,-1.045779457
-Variación mensual Rendimiento BCE (%),DecisionTree,4Var_Produccion,test,t-1,461,415.308372409,165.127170069,-41.044263265
-Variación mensual Rendimiento BCE (%),Ridge,4Var_Produccion,train,t,1255,268.617908463,51.885361663,0.004238393
-Variación mensual Rendimiento BCE (%),Ridge,4Var_Produccion,validacion,t,433,569.877479720,46.177449691,-0.000165452
-Variación mensual Rendimiento BCE (%),Ridge,4Var_Produccion,test,t,461,67.200014068,21.482400801,-0.100789053
-Variación mensual Rendimiento BCE (%),Ridge,4Var_Produccion,train,t-1,1255,268.546029442,52.386377136,0.004771230
-Variación mensual Rendimiento BCE (%),Ridge,4Var_Produccion,validacion,t-1,433,569.766624620,49.783333162,0.000223623
-Variación mensual Rendimiento BCE (%),Ridge,4Var_Produccion,test,t-1,461,67.467402341,22.717914718,-0.109566541
-Variación mensual Rendimiento BCE (%),ArbolPodado,4Var_Produccion,train,t,1255,0.815762958,0.423466510,0.999990816
-Variación mensual Rendimiento BCE (%),ArbolPodado,4Var_Produccion,validacion,t,433,582.564281071,73.028633784,-0.045193175
-Variación mensual Rendimiento BCE (%),ArbolPodado,4Var_Produccion,test,t,461,321.706726465,139.738306340,-24.228164674
-Variación mensual Rendimiento BCE (%),ArbolPodado,4Var_Produccion,train,t-1,1255,0.843933598,0.439876740,0.999990171
-Variación mensual Rendimiento BCE (%),ArbolPodado,4Var_Produccion,validacion,t-1,433,814.963614081,130.156660691,-1.045433183
-Variación mensual Rendimiento BCE (%),ArbolPodado,4Var_Produccion,test,t-1,461,415.307435987,165.057207864,-41.044073665
-Rendimiento cupon 0,LinearRegression,6Var,train,t,1255,0.297998530,0.106733225,0.969125155
-Rendimiento cupon 0,LinearRegression,6Var,validacion,t,433,0.488608102,0.206365267,0.945607915
-Rendimiento cupon 0,LinearRegression,6Var,test,t,461,0.264451425,0.163400476,0.969660804
-Rendimiento cupon 0,LinearRegression,6Var,train,t-1,1255,0.298081329,0.107216144,0.969107995
-Rendimiento cupon 0,LinearRegression,6Var,validacion,t-1,433,0.486890586,0.200588476,0.945989632
-Rendimiento cupon 0,LinearRegression,6Var,test,t-1,461,0.260342161,0.155890603,0.970596349
-Rendimiento cupon 0,RandomForest,6Var,train,t,1255,0.106491820,0.037690565,0.996057161
-Rendimiento cupon 0,RandomForest,6Var,validacion,t,433,0.549117997,0.228750325,0.931301740
-Rendimiento cupon 0,RandomForest,6Var,test,t,461,0.525107100,0.301098281,0.880378834
-Rendimiento cupon 0,RandomForest,6Var,train,t-1,1255,0.112460977,0.039332477,0.995602759
-Rendimiento cupon 0,RandomForest,6Var,validacion,t-1,433,0.502692872,0.212686212,0.942426871
-Rendimiento cupon 0,RandomForest,6Var,test,t-1,461,0.390083159,0.258020377,0.933987428
-Rendimiento BCE,Model_Tree,6Var,train,t,1255,0.000000000,0.000000000,1.000000000
-Rendimiento BCE,Model_Tree,6Var,validacion,t,433,2.993154017,2.163630254,-1.041138657
-Rendimiento BCE,Model_Tree,6Var,test,t,461,2.534529316,1.978908460,-1.786806970
-Rendimiento BCE,Model_Tree,6Var,train,t-1,1255,0.000000000,0.000000000,1.000000000
-Rendimiento BCE,Model_Tree,6Var,validacion,t-1,433,2.814335939,1.924901848,-0.804538914
-Rendimiento BCE,Model_Tree,6Var,test,t-1,461,2.680688802,2.173329718,-2.117489866
-Rendimiento BCE,Ridge,6Var,train,t,1255,1.510885690,0.951020210,0.206330378
-Rendimiento BCE,Ridge,6Var,validacion,t,433,2.693067622,2.176656316,-0.652376066
-Rendimiento BCE,Ridge,6Var,test,t,461,2.204936902,1.714814804,-1.109135987
-Rendimiento BCE,Ridge,6Var,train,t-1,1255,1.494330063,0.932521626,0.223628456
-Rendimiento BCE,Ridge,6Var,validacion,t-1,433,2.647452606,2.132554459,-0.596874430
-Rendimiento BCE,Ridge,6Var,test,t-1,461,2.224277709,1.729134336,-1.146299227
-Rendimiento BCE,ArbolPodado,6Var,train,t,1255,0.495049922,0.340472169,0.914793145
-Rendimiento BCE,ArbolPodado,6Var,validacion,t,433,3.134540143,2.373576449,-1.238525524
-Rendimiento BCE,ArbolPodado,6Var,test,t,461,2.647885594,2.233884354,-2.041660122
-Rendimiento BCE,ArbolPodado,6Var,train,t-1,1255,0.539982231,0.367262671,0.898623923
-Rendimiento BCE,ArbolPodado,6Var,validacion,t-1,433,3.033377588,2.256358383,-1.096367053
-Rendimiento BCE,ArbolPodado,6Var,test,t-1,461,2.800029154,2.385442240,-2.401240618
-Variación mensual Rendimiento BCE (%),LinearRegression,6Var,train,t,1255,268.517505232,52.757034283,0.004982640
-Variación mensual Rendimiento BCE (%),LinearRegression,6Var,validacion,t,433,570.688442983,44.279335362,-0.003014045
-Variación mensual Rendimiento BCE (%),LinearRegression,6Var,test,t,461,68.395282839,22.769037325,-0.140296191
-Variación mensual Rendimiento BCE (%),LinearRegression,6Var,train,t-1,1255,268.344092661,53.749715906,0.006267418
-Variación mensual Rendimiento BCE (%),LinearRegression,6Var,validacion,t-1,433,570.905806439,47.327953943,-0.003778245
-Variación mensual Rendimiento BCE (%),LinearRegression,6Var,test,t-1,461,70.507040798,26.710968851,-0.211798329
-Variación mensual Rendimiento BCE (%),DecisionTree,6Var,train,t,1255,0.000000000,0.000000000,1.000000000
-Variación mensual Rendimiento BCE (%),DecisionTree,6Var,validacion,t,433,591.347797882,72.700879812,-0.076948230
-Variación mensual Rendimiento BCE (%),DecisionTree,6Var,test,t,461,330.385274315,102.214857617,-25.607663417
-Variación mensual Rendimiento BCE (%),DecisionTree,6Var,train,t-1,1255,0.000000000,0.000000000,1.000000000
-Variación mensual Rendimiento BCE (%),DecisionTree,6Var,validacion,t-1,433,708.644477270,124.473340210,-0.546556080
-Variación mensual Rendimiento BCE (%),DecisionTree,6Var,test,t-1,461,587.194485039,185.911918716,-83.048372862
-Variación mensual Rendimiento BCE (%),Ridge,6Var,train,t,1255,268.517508347,52.744405372,0.004982616
-Variación mensual Rendimiento BCE (%),Ridge,6Var,validacion,t,433,570.681698194,44.238979163,-0.002990337
-Variación mensual Rendimiento BCE (%),Ridge,6Var,test,t,461,68.372332668,22.721431069,-0.139531063
-Variación mensual Rendimiento BCE (%),Ridge,6Var,train,t-1,1255,268.344099577,53.731171941,0.006267367
-Variación mensual Rendimiento BCE (%),Ridge,6Var,validacion,t-1,433,570.895090573,47.265543167,-0.003740564
-Variación mensual Rendimiento BCE (%),Ridge,6Var,test,t-1,461,70.454990424,26.626427273,-0.210009819
-Variación mensual Rendimiento BCE (%),ArbolPodado,6Var,train,t,1255,0.804844589,0.429890932,0.999991061
-Variación mensual Rendimiento BCE (%),ArbolPodado,6Var,validacion,t,433,591.408512388,72.616594486,-0.077169385
-Variación mensual Rendimiento BCE (%),ArbolPodado,6Var,test,t,461,330.389488158,102.245824002,-25.608342148
-Variación mensual Rendimiento BCE (%),ArbolPodado,6Var,train,t-1,1255,0.860562883,0.447955028,0.999989780
-Variación mensual Rendimiento BCE (%),ArbolPodado,6Var,validacion,t-1,433,708.557693692,124.366591267,-0.546177308
-Variación mensual Rendimiento BCE (%),ArbolPodado,6Var,test,t-1,461,587.193230222,185.937856574,-83.048013644
+objetivo,modelo,grupo,conjunto,periodo,n,RMSE,MAE,R2,RMSE_persistencia,diferencia_persistencia,alpha
+Bono soberano 10 años (% anual),LinearRegression,2Var,validacion,t-1,433,0.212108726501,0.143481443722,0.96467211318,0.199684508669,0.0124242178318,
+Bono soberano 10 años (% anual),LinearRegression,4Var_Inflacion,validacion,t-1,433,0.202670900018,0.149588275804,0.967746015,0.199684508669,0.00298639134918,
+Bono soberano 10 años (% anual),LinearRegression,4Var_Produccion,validacion,t-1,433,0.212060710872,0.143327414145,0.964688105909,0.199684508669,0.012376202203,
+Bono soberano 10 años (% anual),LinearRegression,6Var,validacion,t-1,433,0.203446148075,0.148360060739,0.967498789938,0.199684508669,0.0037616394065,
+Bono soberano 10 años (% anual),LinearRegression,Solo_rendimiento_anterior,validacion,t-1,433,0.213685780934,0.143430752007,0.964144825862,0.199684508669,0.0140012722651,
+Bono soberano 10 años (% anual),RandomForest,2Var,validacion,t-1,433,0.226460202429,0.164785752061,0.959729745915,0.199684508669,0.0267756937599,
+Bono soberano 10 años (% anual),RandomForest,4Var_Inflacion,validacion,t-1,433,0.22518274755,0.163985514679,0.960182790967,0.199684508669,0.0254982388809,
+Bono soberano 10 años (% anual),RandomForest,4Var_Produccion,validacion,t-1,433,0.230646983308,0.168458275827,0.958226953937,0.199684508669,0.0309624746387,
+Bono soberano 10 años (% anual),RandomForest,6Var,validacion,t-1,433,0.226702738201,0.165750044845,0.959643441944,0.199684508669,0.0270182295324,
+Bono soberano 10 años (% anual),Ridge,2Var,validacion,t-1,433,0.212108726615,0.143481443713,0.964672113142,0.199684508669,0.0124242179466,1e-06
+Bono soberano 10 años (% anual),Ridge,4Var_Inflacion,validacion,t-1,433,0.201742266296,0.150448640288,0.968040911979,0.199684508669,0.00205775762686,10
+Bono soberano 10 años (% anual),Ridge,4Var_Produccion,validacion,t-1,433,0.212060710982,0.143327414127,0.964688105872,0.199684508669,0.0123762023133,1e-06
+Bono soberano 10 años (% anual),Ridge,6Var,validacion,t-1,433,0.201791066641,0.148865419233,0.968025448654,0.199684508669,0.00210655797266,10
+Bono soberano 10 años (% anual),Ridge,Solo_rendimiento_anterior,validacion,t-1,433,0.201538782993,0.136510170201,0.968105349256,0.199684508669,0.00185427432414,31.6227766017
+Rendimiento cupon 0,LinearRegression,2Var,validacion,t-1,433,0.505061811231,0.250928953057,0.941882965977,0.47919124753,0.0258705637014,
+Rendimiento cupon 0,LinearRegression,4Var_Inflacion,validacion,t-1,433,0.486028898418,0.19817541021,0.946180635749,0.47919124753,0.00683765088884,
+Rendimiento cupon 0,LinearRegression,4Var_Produccion,validacion,t-1,433,0.504722574883,0.249716955333,0.941961011035,0.47919124753,0.0255313273537,
+Rendimiento cupon 0,LinearRegression,6Var,validacion,t-1,433,0.48689058627,0.20058847592,0.945989632283,0.47919124753,0.00769933874035,
+Rendimiento cupon 0,LinearRegression,Solo_rendimiento_anterior,validacion,t-1,433,0.488586976943,0.180592011376,0.945612618229,0.47919124753,0.00939572941355,
+Rendimiento cupon 0,RandomForest,2Var,validacion,t-1,433,0.601342224667,0.225641719654,0.917613172749,0.47919124753,0.122150977138,
+Rendimiento cupon 0,RandomForest,4Var_Inflacion,validacion,t-1,433,0.538532147935,0.256760666199,0.933924927836,0.47919124753,0.059340900405,
+Rendimiento cupon 0,RandomForest,4Var_Produccion,validacion,t-1,433,0.63379185314,0.277893681267,0.908481755002,0.47919124753,0.15460060561,
+Rendimiento cupon 0,RandomForest,6Var,validacion,t-1,433,0.629189924421,0.279324860438,0.909805948193,0.47919124753,0.149998676891,
+Rendimiento cupon 0,Ridge,2Var,validacion,t-1,433,0.482761878586,0.217008828316,0.946901736828,0.47919124753,0.00357063105611,56.234132519
+Rendimiento cupon 0,Ridge,4Var_Inflacion,validacion,t-1,433,0.469995349477,0.180059929279,0.949672947038,0.47919124753,-0.00919589805266,56.234132519
+Rendimiento cupon 0,Ridge,4Var_Produccion,validacion,t-1,433,0.482713871631,0.216174812095,0.94691229673,0.47919124753,0.00352262410103,56.234132519
+Rendimiento cupon 0,Ridge,6Var,validacion,t-1,433,0.470306709899,0.180198072457,0.949606244068,0.47919124753,-0.00888453763081,56.234132519
+Rendimiento cupon 0,Ridge,Solo_rendimiento_anterior,validacion,t-1,433,0.472097346086,0.170030382504,0.949221777233,0.47919124753,-0.00709390144382,56.234132519

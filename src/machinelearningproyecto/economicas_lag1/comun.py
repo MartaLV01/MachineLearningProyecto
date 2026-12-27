@@ -1,21 +1,31 @@
-"""Comparación emparejada de predictores económicos en t y t-1."""
+"""Indicadores de t−1 para explicar el rendimiento de t."""
 from pathlib import Path
 
 import pandas as pd
 from sklearn.ensemble import RandomForestRegressor
-from sklearn.linear_model import LinearRegression, Ridge
+from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error, r2_score, root_mean_squared_error
-from sklearn.pipeline import make_pipeline
-from sklearn.preprocessing import StandardScaler
-from sklearn.tree import DecisionTreeRegressor
 
 from machinelearningproyecto import particiones_temporales as temporal
-from machinelearningproyecto.variacion_rendimiento_bce import COLUMNA
+from machinelearningproyecto.economicas_lag1.busqueda_bosque import optimizar_bosque
+from machinelearningproyecto.modelos_regularizados import (
+    Ridge_RendimientoBCE_2Var, Ridge_RendimientoBCE_4Var_Inflacion,
+    Ridge_RendimientoBCE_4Var_Produccion, Ridge_RendimientoBCE_6Var,
+)
+from machinelearningproyecto.modelos_regularizados.busqueda_ridge import optimizar_ridge
+
+RIDGE = {
+    '2Var': Ridge_RendimientoBCE_2Var,
+    '4Var_Inflacion': Ridge_RendimientoBCE_4Var_Inflacion,
+    '4Var_Produccion': Ridge_RendimientoBCE_4Var_Produccion,
+    '6Var': Ridge_RendimientoBCE_6Var,
+}
 
 BASE = Path(__file__).resolve().parent
 CUPON = 'Rendimiento cupon 0'
+BONO = 'Bono soberano 10 años (% anual)'
 ANTERIOR = 'Rendimiento cupon 0 mes anterior'
-BCE = 'Rendimiento BCE'
+OBJETIVOS = {CUPON: ANTERIOR, BONO: 'Bono soberano 10 años mes anterior'}
 INFLACION, IPP, PARO, DEUDA, EURIBOR, IPI = temporal.features
 GRUPOS = {
     '2Var': [DEUDA, EURIBOR],
@@ -23,20 +33,10 @@ GRUPOS = {
     '4Var_Produccion': [DEUDA, EURIBOR, PARO, IPI],
     '6Var': temporal.features,
 }
-# Profundidad, mínimo para dividir y (en Random Forest) número de árboles.
-# Parámetros elegidos en los README de Model_Tree y RandomForest.
-BOSQUES = {
-    '2Var': (5, 30, 200), '4Var_Inflacion': (5, 2, 400),
-    '4Var_Produccion': (10, 30, 200), '6Var': (15, 2, 200),
-}
-ARBOLES = {
-    '2Var': (15, 30), '4Var_Inflacion': (15, 15),
-    '4Var_Produccion': (5, 10), '6Var': (None, 2),
-}
 
 
 def añadir_retardos(df):
-    """Empareja por país y mes natural antes de filtrar valores ausentes."""
+    """Calcula cada retardo por país y mes natural, antes de filtrar ausencias."""
     datos = df.copy()
     datos['Fecha'] = pd.to_datetime(datos['Fecha'], format='ISO8601')
     datos['País ISO'] = datos['País ISO'].astype('string').str.strip().replace('', pd.NA)
@@ -44,62 +44,111 @@ def añadir_retardos(df):
     claves = ['País ISO', 'Mes']
     if datos[claves].isna().any().any() or datos.duplicated(claves).any():
         raise ValueError('Se requiere una clave válida y única por país y mes.')
-    previos = datos[claves + GRUPOS['6Var']].copy()
+    nombres = {c: c + '_lag1' for c in GRUPOS['6Var']}
+    nombres.update({c: lag for c, lag in OBJETIVOS.items() if c in datos})
+    previos = datos[claves + list(nombres)].rename(columns=nombres)
     previos['Mes'] += 1
-    return datos.join(previos.set_index(claves), on=claves, rsuffix='_lag1',
+    # Recalcular también el retardo del cupón que ya viene en el CSV.
+    datos = datos.drop(columns=list(nombres.values()), errors='ignore')
+    return datos.join(previos.set_index(claves), on=claves,
                       validate='one_to_one').drop(columns='Mes')
 
 
-def modelos(grupo):
-    profundidad, minimo, n = BOSQUES[grupo]
-    bosque = RandomForestRegressor(n_estimators=n, max_depth=profundidad,
-                                   min_samples_split=minimo, random_state=42)
-    profundidad, minimo = ARBOLES[grupo]
-    arbol = DecisionTreeRegressor(max_depth=profundidad, min_samples_split=minimo,
-                                  random_state=42)
-    return {
-        CUPON: {'LinearRegression': LinearRegression(), 'RandomForest': bosque},
-        BCE: {'Model_Tree': arbol},
-        COLUMNA: {'LinearRegression': LinearRegression(),
-                  'DecisionTree': DecisionTreeRegressor(random_state=42)},
-    }
+def preparar_datos(df):
+    """Usar una sola división de referencia para todos los grupos y objetivos."""
+    datos = df.copy()
+    datos['Fecha'] = pd.to_datetime(datos['Fecha'], format='ISO8601')
+    # La misma muestra y función que usan los modelos originales de seis variables.
+    columnas = GRUPOS['6Var'] + [ANTERIOR]
+    train, val, _ = temporal.dividir_datos(datos, columnas, CUPON, columnas + ['País ISO'])
+
+    # Incluir el historial previo al primer mes elegible para calcular sus retardos.
+    # El test reservado por dividir_datos queda fuera de esta preparación.
+    disponibles = añadir_retardos(datos.loc[datos.Fecha <= val.Fecha.max()])
+    claves = ['Fecha', 'País ISO']
+    bloques = []
+    for bloque in (train, val):
+        seleccion = bloque[claves].merge(disponibles, on=claves, how='left', validate='one_to_one')
+        bloques.append(seleccion)
+    return tuple(bloques)
 
 
-def comparar(grupo, objetivo, estimadores, datos):
-    actuales = GRUPOS[grupo]
-    anteriores = [c + '_lag1' for c in actuales]
-    comunes = [ANTERIOR] if objetivo == CUPON else []
-    columnas = actuales + anteriores + comunes
-    # Una sola división para ambos ajustes. País y fecha nunca son predictores.
-    xt, yt, xv, yv, xp, yp, _, _ = temporal.separar_dataframe(
-        datos, columnas, objetivo, columnas + ['País ISO'])
-    filas = []
-    for nombre, modelo in estimadores.items():
-        for periodo, variables in [('t', actuales), ('t-1', anteriores)]:
-            x = variables + comunes
-            modelo.fit(xt[x], yt)
-            for conjunto, X, y in [('train', xt, yt), ('validacion', xv, yv), ('test', xp, yp)]:
-                pred = modelo.predict(X[x])
-                filas.append(dict(objetivo=objetivo, modelo=nombre, grupo=grupo,
-                                  conjunto=conjunto, periodo=periodo, n=len(y),
-                                  RMSE=root_mean_squared_error(y, pred),
-                                  MAE=mean_absolute_error(y, pred), R2=r2_score(y, pred)))
-    return pd.DataFrame(filas)
+def particiones(datos, objetivo):
+    """Filtrar ausencias de entrenamiento sin cambiar los cortes temporales."""
+    train, val = datos
+    requeridas = [objetivo, OBJETIVOS[objetivo]] + [c + '_lag1' for c in GRUPOS['6Var']]
+    if val[requeridas].isna().any().any():
+        raise ValueError(f'Faltan datos de {objetivo} en la validación común.')
+    return train.dropna(subset=requeridas), val
 
 
-def ejecutar(grupo, objetivo=None, familia=None):
-    datos = añadir_retardos(temporal.leer_csv('euribor_datos_variacion_1.csv'))
-    datos[BCE] = datos[CUPON]  # Misma serie en euribor_datos_variacion.csv.
-    tablas = []
-    for target, estimadores in modelos(grupo).items():
-        if objetivo and objetivo != target:
-            continue
-        if target != CUPON:
-            estimadores.update(Ridge=make_pipeline(StandardScaler(), Ridge(alpha=1.0)),
-                               ArbolPodado=DecisionTreeRegressor(ccp_alpha=0.01, random_state=42))
-        if familia:
-            estimadores = {familia: estimadores[familia]}
-        tablas.append(comparar(grupo, target, estimadores, datos))
+def configuraciones(grupos, anterior, familia):
+    if familia in (None, 'LinearRegression'):
+        yield 'LinearRegression', 'Solo_rendimiento_anterior', [anterior], LinearRegression()
+    if familia in (None, 'Ridge'):
+        # Control para separar el efecto de regularizar del de añadir indicadores.
+        yield 'Ridge', 'Solo_rendimiento_anterior', [anterior], RIDGE['2Var'].crear_modelo()
+    for grupo in grupos:
+        columnas = [c + '_lag1' for c in GRUPOS[grupo]] + [anterior]
+        if familia in (None, 'LinearRegression'):
+            yield 'LinearRegression', grupo, columnas, LinearRegression()
+        if familia in (None, 'Ridge'):
+            original = RIDGE[grupo]
+            if original.features != GRUPOS[grupo]:
+                raise ValueError(f'Los indicadores de Ridge no coinciden con {grupo}.')
+            yield 'Ridge', grupo, columnas, original.crear_modelo()
+        if familia in (None, 'RandomForest'):
+            yield 'RandomForest', grupo, columnas, RandomForestRegressor(random_state=42, n_jobs=1)
+
+
+def evaluar(y, pred, previo):
+    rmse = root_mean_squared_error(y, pred)
+    referencia = root_mean_squared_error(y, previo)
+    return dict(n=len(y), RMSE=rmse, MAE=mean_absolute_error(y, pred),
+                R2=r2_score(y, pred) if len(y) > 1 else float('nan'),
+                RMSE_persistencia=referencia, diferencia_persistencia=rmse - referencia)
+
+
+def comparar(datos, objetivo, grupos=GRUPOS, familia=None, busquedas=None):
+    train, val = particiones(datos, objetivo)
+    anterior = OBJETIVOS[objetivo]
+    filas, paises = [], []
+    if familia in (None, 'RandomForest'):
+        _, folds = temporal.folds_temporales(train['Fecha'])
+    for nombre, grupo, columnas, modelo in configuraciones(grupos, anterior, familia):
+        claves = dict(objetivo=objetivo, modelo=nombre, grupo=grupo,
+                      conjunto='validacion', periodo='t-1')
+        if nombre in ('Ridge', 'RandomForest'):
+            print(f'\n{nombre} · {objetivo} · {grupo}', flush=True)
+            if nombre == 'Ridge':
+                modelo, historial = optimizar_ridge(
+                    modelo, train[columnas], train[objetivo], val[columnas], val[objetivo])
+                claves['alpha'] = modelo.named_steps['ridge'].alpha
+                historial = historial.assign(conjunto='validacion', periodo='t-1', n=len(val))
+            else:
+                modelo, historial = optimizar_bosque(modelo, train[columnas], train[objetivo], folds)
+            if busquedas is not None:
+                busquedas.setdefault(nombre, []).append(historial.assign(objetivo=objetivo, grupo=grupo))
+        else:
+            modelo.fit(train[columnas], train[objetivo])
+        pred = pd.Series(modelo.predict(val[columnas]), index=val.index)
+        filas.append({**claves, **evaluar(val[objetivo], pred, val[anterior])})
+        for pais, sub in val.groupby('País ISO'):
+            medidas = evaluar(sub[objetivo], pred.loc[sub.index], sub[anterior])
+            paises.append({**claves, 'pais': pais, **medidas})
+    return pd.DataFrame(filas), pd.DataFrame(paises)
+
+
+def ejecutar(grupo=None, objetivo=None, familia=None, *, busquedas=None):
+    """Ejecuta un grupo desde los scripts individuales o todos los grupos."""
+    datos = preparar_datos(temporal.leer_csv('euribor_datos_variacion_1.csv'))
+    grupos = [grupo] if grupo else GRUPOS
+    objetivos = [objetivo] if objetivo else OBJETIVOS
+    tablas, paises = [], []
+    for target in objetivos:
+        tabla, detalle = comparar(datos, target, grupos, familia, busquedas)
+        tablas.append(tabla)
+        paises.append(detalle)
     resultado = pd.concat(tablas, ignore_index=True)
     print(resultado.round(6).to_string(index=False))
-    return resultado
+    return resultado, pd.concat(paises, ignore_index=True)

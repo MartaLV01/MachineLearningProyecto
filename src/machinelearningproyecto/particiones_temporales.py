@@ -1,7 +1,7 @@
 """Ejecutar después de cargar el Excel en df y antes de las regresiones.
 
 Requiere: pandas y numpy.
-Conserva el test desde enero de 2025 y los cinco folds originales.
+Reserva el test desde enero de 2025. Los cinco bloques internos usan solo entrenamiento.
 Configura features y target para que coincidan con tu regresión.
 """
 import numpy as np
@@ -64,8 +64,8 @@ def separacion_variables_entrenamiento(nombre_archivo, features, target, variabl
     return separar_dataframe(df, features, target, variables_pais, devolver_folds=devolver_folds)
 
 
-def separar_dataframe(df, features, target, variables_pais, *, devolver_folds=False):
-    """Aplica las mismas particiones a datos ya preparados en memoria."""
+def dividir_datos(df, features, target, variables_pais):
+    """Conserva las claves de país y fecha para evaluar las mismas filas por país."""
     # 1. Preparación: conservar juntos todos los países del mismo mes.
     datos = df[['Fecha'] + variables_pais + [target]].copy()
     datos['Fecha'] = pd.to_datetime(datos['Fecha'], dayfirst=True, errors='coerce')
@@ -98,23 +98,22 @@ def separar_dataframe(df, features, target, variables_pais, *, devolver_folds=Fa
     if not test.empty:
         assert val['Fecha'].max() < test['Fecha'].min()
 
-    # Para las regresiones numéricas; País ISO no se introduce sin codificar.
-    X_train, y_train = train[features], train[target]
-    X_val, y_val = val[features], val[target]
-    X_test, y_test = test[features], test[target]
-    # Si tu modelo codifica País ISO, usa train/val/test[variables_pais].
+    return train, val, test
 
-    # 4. Cinco bloques originales: meses consecutivos y filas similares.
-    # Son una evaluación alternativa a la división anterior sobre train_val.
-    # El primer bloque solo aporta entrenamiento; los cuatro siguientes
-    # se validan con todos los bloques anteriores (ventana expansiva).
+
+def folds_temporales(fechas):
+    """Cinco bloques de meses completos y cuatro evaluaciones con ventana expansiva."""
+    meses = fechas.dt.to_period('M')
+    conteo = meses.value_counts().sort_index()
+    if meses.isna().any() or len(conteo) < 5:
+        raise ValueError('Se requieren fechas válidas y al menos cinco meses distintos.')
     n_splits = 5
     acumulado = conteo.cumsum().to_numpy()
     cortes = []
     anterior = 0
     for k in range(1, n_splits):
         candidatos = np.arange(anterior + 1, len(conteo) - (n_splits - k) + 1)
-        errores = np.abs(acumulado[candidatos - 1] - k * len(train_val) / n_splits)
+        errores = np.abs(acumulado[candidatos - 1] - k * len(meses) / n_splits)
         corte = int(candidatos[np.argmin(errores)])
         cortes.append(corte)
         anterior = corte
@@ -125,24 +124,30 @@ def separar_dataframe(df, features, target, variables_pais, *, devolver_folds=Fa
         for numero, meses in enumerate(bloques, start=1)
         for mes in meses
     }
-    train_val['Fold'] = train_val['Mes'].map(mapa_folds)
+    numeros = meses.map(mapa_folds)
 
     # Índices POSICIONALES para usar con iloc o cv=folds en scikit-learn.
-    X_cv, y_cv = train_val[features], train_val[target]
     folds = []
     for numero in range(2, n_splits + 1):
-        entrenamiento = train_val['Fold'].lt(numero).to_numpy()
-        validacion = train_val['Fold'].eq(numero).to_numpy()
+        entrenamiento = numeros.lt(numero).to_numpy()
+        validacion = numeros.eq(numero).to_numpy()
         folds.append((np.flatnonzero(entrenamiento), np.flatnonzero(validacion)))
 
-    # Uso junto a tu regresión (sin entrenar nada aquí):
-    # for numero, (idx_train, idx_val) in enumerate(folds, start=1):
-    #     X_train_fold, y_train_fold = X_cv.iloc[idx_train], y_cv.iloc[idx_train]
-    #     X_val_fold, y_val_fold = X_cv.iloc[idx_val], y_cv.iloc[idx_val]
-    #     ... ajustar un modelo nuevo y evaluar este fold ...
-    # Los índices de folds corresponden a X_cv/y_cv, no a X_train/y_train.
-    # La validación final comparte datos con los folds: no es un holdout
-    # independiente si ya se usaron los folds para seleccionar el modelo.
+    return numeros, folds
+
+
+def separar_dataframe(df, features, target, variables_pais, *, devolver_folds=False):
+    """Aplica las mismas particiones a datos ya preparados en memoria."""
+    train, val, test = dividir_datos(df, features, target, variables_pais)
+    # Para las regresiones numéricas; País ISO no se introduce sin codificar.
+    X_train, y_train = train[features], train[target]
+    X_val, y_val = val[features], val[target]
+    X_test, y_test = test[features], test[target]
+    # Si tu modelo codifica País ISO, usa train/val/test[variables_pais].
+
+    # 4. La validación externa nunca participa en la búsqueda de hiperparámetros.
+    train['Fold'], folds = folds_temporales(train['Fecha'])
+    X_cv, y_cv = X_train, y_train
 
     # 5. Mostrar claramente las divisiones, sin guardar archivos ni ajustar modelos.
     resumen_division = pd.DataFrame([
@@ -150,39 +155,15 @@ def separar_dataframe(df, features, target, variables_pais, *, devolver_folds=Fa
         'Fin': d['Fecha'].max()}
         for nombre, d in [('Train', train), ('Validación', val), ('Test', test)]
     ])
-    resumen_folds = train_val.groupby('Fold').agg(
+    resumen_folds = train.groupby('Fold').agg(
         Inicio=('Fecha', 'min'), Fin=('Fecha', 'max'),
         Filas=('Fecha', 'size'), Meses=('Mes', 'nunique'),
     )
     print('\nDIVISIÓN TEMPORAL TRAIN / VALIDACIÓN / TEST')
     print(resumen_division.to_string(index=False))
-    print('\nCINCO BLOQUES DE VALIDACIÓN ORIGINALES')
+    print('\nCINCO BLOQUES INTERNOS DE ENTRENAMIENTO')
     print(resumen_folds.to_string())
 
 
     resultado = (X_train, y_train, X_val, y_val, X_test, y_test, X_cv, y_cv)
     return (*resultado, folds) if devolver_folds else resultado
-
-
-
-"""
-ESTO ESLO QUE DEBERIA DAR AL EEJECUTAR LA FILE: 
-
-DIVISIÓN TEMPORAL TRAIN / VALIDACIÓN / TEST
-  Conjunto  Filas     Inicio        Fin
-     Train   1296 2010-06-30 2023-07-31
-Validación    434 2023-08-31 2024-12-31
-      Test    463 2025-01-31 2026-07-31
-
-CINCO BLOQUES DE VALIDACIÓN ORIGINALES
-         Inicio        Fin  Filas  Meses
-Fold                                    
-1    2010-06-30 2020-04-30    334     94
-2    2020-05-31 2021-07-31    362     15
-3    2021-08-31 2022-09-30    346     14
-4    2022-10-31 2023-10-31    332     13
-5    2023-11-30 2024-12-31    356     14
-
-"""""
-
-
