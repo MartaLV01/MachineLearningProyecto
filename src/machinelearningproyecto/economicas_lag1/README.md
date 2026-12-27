@@ -82,6 +82,13 @@ Todos los predictores de los tres CSV corresponden a t−1, incluido el rendimie
 3. Justificar el uso del IPP en nivel frente al HICP interanual. Si se estudian cambios de rendimiento, usar la diferencia en puntos porcentuales y reconstruir el nivel para compararlo con la persistencia.
 4. Presentar primero el cupón cero y las tres preguntas anteriores. Dejar el bono a diez años y el diagnóstico de residuos de las regresiones como análisis complementarios. Explicar la diferencia de Ridge frente a mínimos cuadrados y compararla con la persistencia.
 
+## Cómo leer el código
+
+1. [ejecutar_todos.py](ejecutar_todos.py) lanza el análisis y guarda los resultados. Los scripts de cada grupo llaman al mismo código con un filtro de modelo y grupo.
+2. En [comun.py](comun.py), `preparar_datos` obtiene los cortes de [particiones_temporales.py](../particiones_temporales.py) y construye los retardos de cada país. `predictores` indica qué columnas usa cada modelo.
+3. `ajustar` entrena la regresión lineal o llama a la búsqueda de [Ridge](../modelos_regularizados/busqueda_ridge.py) o del [bosque](busqueda_bosque.py). La primera selecciona α en validación. La segunda compara combinaciones en bloques de entrenamiento.
+4. `comparar` calcula las predicciones de validación una vez. `evaluar` mide el error global y por país frente a la persistencia.
+
 ## Ejecución desde la raíz
 
 ```bash

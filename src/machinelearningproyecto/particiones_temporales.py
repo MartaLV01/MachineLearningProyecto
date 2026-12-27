@@ -1,41 +1,20 @@
-"""Ejecutar después de cargar el Excel en df y antes de las regresiones.
+"""Particiones mensuales comunes. El test queda reservado desde enero de 2025."""
+from pathlib import Path
 
-Requiere: pandas y numpy.
-Reserva el test desde enero de 2025. Los cinco bloques internos usan solo entrenamiento.
-Configura features y target para que coincidan con tu regresión.
-"""
 import numpy as np
 import pandas as pd
-from pathlib import Path
 
 from machinelearningproyecto.variacion_rendimiento_bce import COLUMNA, añadir_variacion
 
-# TODO 1: organizarlo en funciones
-# TODO 2: que cada una de las files que haga un modelo importe estas funciones
+DATOS = Path(__file__).resolve().parents[2] / 'data'
+
 
 def leer_excel(nombre_archivo):
-    # Leer el archivo especificando la hoja correcta: 'Regresion'
-    #df = pd.read_excel(Path(__file__).resolve().parents[2] / 'data' / 'euribor_datos.xlsx', sheet_name='Regresion', header=5)
-    df = pd.read_excel(Path(__file__).resolve().parents[2] / 'data' / nombre_archivo, sheet_name='Regresion', header=5)
-    return df
-    #df.head(10)
-    #print(df.head(5))
+    return pd.read_excel(DATOS / nombre_archivo, sheet_name='Regresion', header=5)
+
 
 def leer_csv(nombre_archivo):
-    # Leer el archivo especificando la hoja correcta: 'Regresion'
-    #df = pd.read_excel(Path(__file__).resolve().parents[2] / 'data' / 'euribor_datos_variacion_1.csv', sheet_name='Regresion', header=5)
-    df = pd.read_csv(Path(__file__).resolve().parents[2] / 'data' / nombre_archivo)
-    return df
-    #df.head(10)
-    #print(df.head(5))
-
-"""
-No harua falta ya que esas varibales no se meten en la division de los datos
-#copiamos el daframe en uno sobre el que trabajaremos
-df_model = df.copy()
-drop_columns = ["Estado bonos", "Estado IPC", "Estado IPP Eurostat", "Estado deuda BCE"]
-df_model = df_model.drop(columns=drop_columns, errors="ignore")
-"""
+    return pd.read_csv(DATOS / nombre_archivo)
 
 
 features = [
@@ -49,13 +28,13 @@ features = [
 target = 'Rendimiento BCE'  # O: 'Bono soberano 10 años (% anual)'
 variables_pais = features + ['País ISO']
 
-# En modelos_variacopn_bce no se deculven 
+
 def separacion_variables_entrenamiento(nombre_archivo, features, target, variables_pais, *, devolver_folds=False):
     extension_archivo = Path(nombre_archivo).suffix.lower()
     if extension_archivo == ".xlsx":
-        df = leer_excel(nombre_archivo) # esto se usa para el archivo de aturocorrelacion/
+        df = leer_excel(nombre_archivo)
     elif extension_archivo == ".csv":
-        df = leer_csv(nombre_archivo) # esto es para los archivos de las otras carpetas
+        df = leer_csv(nombre_archivo)
     else:
         raise ValueError(f"Formato de archivo no soportado: {extension_archivo}")
     
@@ -109,6 +88,7 @@ def folds_temporales(fechas):
         raise ValueError('Se requieren fechas válidas y al menos cinco meses distintos.')
     n_splits = 5
     acumulado = conteo.cumsum().to_numpy()
+    # Aproximar el mismo número de filas por bloque sin dividir un mes.
     cortes = []
     anterior = 0
     for k in range(1, n_splits):
@@ -145,11 +125,11 @@ def separar_dataframe(df, features, target, variables_pais, *, devolver_folds=Fa
     X_test, y_test = test[features], test[target]
     # Si tu modelo codifica País ISO, usa train/val/test[variables_pais].
 
-    # 4. La validación externa nunca participa en la búsqueda de hiperparámetros.
+    # Los bloques internos del bosque usan exclusivamente entrenamiento.
     train['Fold'], folds = folds_temporales(train['Fecha'])
     X_cv, y_cv = X_train, y_train
 
-    # 5. Mostrar claramente las divisiones, sin guardar archivos ni ajustar modelos.
+    # Mostrar los cortes para que se puedan comprobar al ejecutar un modelo.
     resumen_division = pd.DataFrame([
         {'Conjunto': nombre, 'Filas': len(d), 'Inicio': d['Fecha'].min(),
         'Fin': d['Fecha'].max()}

@@ -1,26 +1,6 @@
-"""Regresión Ridge para el rendimiento BCE."""
-from sklearn.linear_model import Ridge
-from sklearn.pipeline import make_pipeline
-from sklearn.preprocessing import StandardScaler
-
-features = [
-    'Títulos públicos (% PIB, mensual)',
-    'Euríbor 12M (% anual)',
-    'Inflación HICP interanual (%)',
-    'IPP país (2021=100)',
-]
-
-
-def crear_modelo():
-    """Estimador original de main. GridSearchCV sustituye alpha en cada ajuste."""
-    return make_pipeline(StandardScaler(), Ridge(alpha=1.0))
-
-
-def main():
-    from machinelearningproyecto.economicas_lag1.comun import ejecutar
-
-    ejecutar('4Var_Inflacion', familia='Ridge')
+"""Ridge con predictores del mes anterior para el grupo 4Var_Inflacion."""
+from machinelearningproyecto.economicas_lag1.comun import ejecutar
 
 
 if __name__ == '__main__':
-    main()
+    ejecutar('4Var_Inflacion', familia='Ridge')
