@@ -10,22 +10,24 @@ import pandas as pd
 from statsmodels.regression.linear_model import OLS
 from statsmodels.stats.stattools import durbin_watson
 
-BASE = Path(__file__).resolve().parent
+from machinelearningproyecto.autocorrelacion.analizar import BASE, main as analizar
 MODELOS = ['2Var', '4Var_Inflacion', '4Var_Produccion', '6Var']
 
 
 def metricas(filas, prediccion):
-    errores = filas['Rendimiento BCE'].to_numpy() - np.asarray(prediccion)
+    errores = filas['Rendimiento cupon 0'].to_numpy() - np.asarray(prediccion)
     return float(np.sqrt(np.mean(errores ** 2))), float(np.mean(np.abs(errores)))
 
 
 def r2_prediccion(filas, prediccion):
-    y = filas['Rendimiento BCE'].to_numpy()
+    y = filas['Rendimiento cupon 0'].to_numpy()
     denominador = np.sum((y - y.mean()) ** 2)
     return float(1 - np.sum((y - np.asarray(prediccion)) ** 2) / denominador) if denominador > 0 else np.nan
 
 
 def ejecutar():
+    if not (BASE / 'resumen_autocorrelacion.csv').exists():
+        analizar()
     resultados, parametros, predicciones, por_pais = [], [], [], []
     coeficientes, ajustes, metricas_prediccion, dw_paises = [], [], [], []
     for modelo in MODELOS:
@@ -69,9 +71,9 @@ def ejecutar():
         datos['correccion_disponible'] = datos.error_lag1.notna()
         # Sin observación del mes anterior se conserva la predicción base.
         datos['prediccion_AR1'] = datos.prediccion + phi * datos.error_lag1.fillna(0)
-        datos['error_AR1'] = datos['Rendimiento BCE'] - datos.prediccion_AR1
+        datos['error_AR1'] = datos['Rendimiento cupon 0'] - datos.prediccion_AR1
         predicciones.append(datos)
-        for conjunto in ['train', 'validacion', 'test']:
+        for conjunto in ['validacion']:
             bloque = datos.loc[datos.conjunto == conjunto]
             for muestra in ['pares_consecutivos', 'todas_las_filas']:
                 evaluacion = bloque.loc[bloque.correccion_disponible] if muestra == 'pares_consecutivos' else bloque
@@ -112,7 +114,7 @@ def ejecutar():
     pd.concat(predicciones, ignore_index=True).to_csv(BASE / 'AR1_predicciones.csv', index=False)
     lineas = ['# Resultados de la corrección AR(1)', '',
         'Se estima un phi común a todos los países por cada modelo base, exclusivamente con pares de errores consecutivos de entrenamiento. El retardo pertenece siempre al mismo país y al mes inmediatamente anterior. No se reestiman los modelos base ni se usan validación o test para ajustar phi.', '',
-        '**Escenario: predicción a un mes con el resultado del mes anterior ya observado.** En validación y test se actualiza el error anterior observado, pero no los parámetros. Esto no equivale a pronosticar todo el período de una sola vez. Los errores de entrenamiento son residuos del ajuste, por lo que sus métricas son descriptivas y optimistas.', '',
+        '**Escenario: predicción a un mes con el resultado del mes anterior ya observado.** En validación se actualiza el error anterior observado, pero no los parámetros. Esto no equivale a pronosticar todo el período de una sola vez. Los errores de entrenamiento son residuos del ajuste, por lo que sus métricas son descriptivas y optimistas.', '',
         '## Coeficientes', '', '| Modelo | Phi | Pares de entrenamiento |', '|---|---:|---:|']
     for r in parametros:
         lineas.append(f"| {r['modelo']} | {r['phi']:.4f} | {r['pares_train']} |")
@@ -125,8 +127,8 @@ def ejecutar():
         'El test ya se había inspeccionado al recomendar el retardo: estos resultados son retrospectivos y no una confirmación independiente de la elección. Para confirmar la mejora conviene una evaluación temporal nueva. No se ha comparado AR(2) ni seleccionado otro orden.', '']
     lineas += ['## Métricas equivalentes a los modelos originales', '',
         'AR1_coeficientes.csv: b, error estándar, t, p-valor, intervalo al 95 % y significación del coeficiente phi. Son inferencias OLS convencionales, condicionales a los residuos estimados del modelo base; no incorporan la incertidumbre de esa primera etapa.', '',
-        'AR1_metricas_ajuste.csv: N, R² y R² ajustado no centrados (regresión sin constante), F, p-valor F, RMSE, MAE, AIC y BIC del ajuste error_t = phi × error_(t−1) en entrenamiento. No son el R², AIC o BIC del modelo completo sobre Rendimiento BCE ni se deben comparar con los AIC/BIC de los OLS originales.', '',
-        'AR1_metricas_prediccion.csv: R² centrado, RMSE y MAE sobre Rendimiento BCE, para original y AR1 en entrenamiento, validación y test; tanto en pares consecutivos como en todas las filas. Estas son las métricas para comparar predicciones finales.', '',
+        'AR1_metricas_ajuste.csv: N, R² y R² ajustado no centrados (regresión sin constante), F, p-valor F, RMSE, MAE, AIC y BIC del ajuste error_t = phi × error_(t−1) en entrenamiento. No son el R², AIC o BIC del modelo completo sobre Rendimiento cupon 0 ni se deben comparar con los AIC/BIC de los OLS originales.', '',
+        'AR1_metricas_prediccion.csv: R² centrado, RMSE y MAE sobre Rendimiento cupon 0, para original y AR1 en validación; tanto en pares consecutivos como en todas las filas. Estas son las métricas para comparar predicciones finales.', '',
         'AR1_durbin_watson_por_pais.csv: Durbin–Watson de los errores originales y corregidos por país, conjunto y tramo mensual continuo; no se concatenan países para calcularlo.', '']
     (BASE / 'AR1_resultados.md').write_text('\n'.join(lineas), encoding='utf-8')
     for nombre, tabla in [('Coeficientes AR1', coeficientes), ('Ajuste de los errores en entrenamiento', ajustes),

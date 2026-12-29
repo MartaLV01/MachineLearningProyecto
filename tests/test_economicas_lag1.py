@@ -164,8 +164,10 @@ class MetricasTest(unittest.TestCase):
         tabla = pd.read_csv(BASE / 'metricas.csv')
         paises = pd.read_csv(BASE / 'metricas_por_pais.csv')
         pares = pd.read_csv(BASE / 'comparacion_RMSE.csv')
-        for archivo in (tabla, paises, pares):
+        self.assertNotIn('conjunto', tabla.columns)
+        for archivo in (paises, pares):
             self.assertEqual(set(archivo.conjunto), {'validacion'})
+        for archivo in (tabla, paises, pares):
             self.assertEqual(set(archivo.periodo), {'t-1'})
         self.assertEqual(set(tabla.objetivo), {CUPON, BONO})
         self.assertEqual(set(tabla.modelo), {'LinearRegression', 'RandomForest', 'Ridge'})

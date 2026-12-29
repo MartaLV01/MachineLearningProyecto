@@ -16,7 +16,7 @@ def guardar(resultados, paises, busquedas):
         archivo = archivos[familia]
         pd.concat(busquedas[familia], ignore_index=True).to_csv(
             BASE / archivo, index=False, float_format='%.12g')
-    resultados.to_csv(BASE / 'metricas.csv', index=False, float_format='%.12g')
+    resultados.drop(columns="conjunto").to_csv(BASE / 'metricas.csv', index=False, float_format='%.12g')
     paises.to_csv(BASE / 'metricas_por_pais.csv', index=False, float_format='%.12g')
     columnas = ['objetivo', 'modelo', 'grupo', 'conjunto', 'periodo', 'n', 'alpha',
                 'RMSE', 'RMSE_persistencia', 'diferencia_persistencia']
