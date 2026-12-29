@@ -108,3 +108,39 @@ El primer comando regenera los CSV de validación y el detalle de las búsquedas
 - [Métricas globales](metricas.csv) incluye RMSE, MAE, R² y la referencia de persistencia. Una `diferencia_persistencia` negativa indica que el modelo mejora la referencia.
 - [Comparación con persistencia](comparacion_RMSE.csv) ordena los modelos de menor a mayor RMSE dentro de cada objetivo.
 - [Métricas por país](metricas_por_pais.csv) desglosa las predicciones de validación del modelo común con información del mes anterior.
+
+## ¿Depende el resultado de un país?
+
+Ejecutar desde la raíz después de generar las métricas.
+
+```bash
+.venv/bin/python src/machinelearningproyecto/economicas_lag1/ridge_por_pais.py
+```
+
+[Resultados por país](ridge_por_pais.csv) para Ridge con inflación y cupón cero en t−1.
+Se mantienen las fechas y el α seleccionado en la validación completa (56,2341).
+Cada fila identifica el país retirado. Las filas están ordenadas por el cambio absoluto
+del RMSE al omitir ese país de la evaluación.
+
+1. Se evalúa el modelo común sobre los otros países. El cambio frente al RMSE global
+   es `cambio_por_exclusion`.
+2. Se vuelven a ajustar el escalado y Ridge sin ese país. Se evalúan las mismas filas
+   del resto. El cambio frente al paso 1 es `cambio_por_reentrenar`.
+   Si `diferencia_persistencia_resto` es negativa, gana Ridge.
+3. Las tres columnas finales comparan, solo en el país retirado, el modelo completo,
+   el ajustado sin él y la persistencia. El país no interviene en ese segundo ajuste,
+   aunque sí participó en la elección original de α. Es un análisis de sensibilidad.
+
+| País retirado | RMSE resto con ajuste original | RMSE resto tras reentrenar | Persistencia del resto |
+|---|---:|---:|---:|
+| Ninguno | 0,469995 | 0,469995 | 0,479191 |
+| Dinamarca | 0,267081 | 0,266554 | 0,266274 |
+| Hungría | 0,476926 | 0,482220 | 0,480433 |
+
+Con Dinamarca cambia principalmente la composición de la validación. Enero y febrero
+de 2024 concentran el 70,04 % de la suma de errores cuadrados de persistencia.
+El [BCE](https://data.ecb.europa.eu/data/datasets/GFS/GFS.M.N.DK.W0.S13.S1.N.L.LE.F3C.T._Z.RT._T.F.V.A1._T)
+confirma el salto y la caída. Con Hungría la clasificación cambia solo al reentrenar.
+En las otras 24 exclusiones Ridge sigue superando la persistencia tras el reajuste.
+Se conserva la muestra completa como resultado principal. La influencia de un país
+justifica presentar una comparación sin él, pero por sí sola no demuestra un error.

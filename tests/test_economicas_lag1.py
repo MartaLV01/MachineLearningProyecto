@@ -165,8 +165,8 @@ class MetricasTest(unittest.TestCase):
         paises = pd.read_csv(BASE / 'metricas_por_pais.csv')
         pares = pd.read_csv(BASE / 'comparacion_RMSE.csv')
         self.assertNotIn('conjunto', tabla.columns)
-        for archivo in (paises, pares):
-            self.assertEqual(set(archivo.conjunto), {'validacion'})
+        self.assertNotIn('conjunto', paises.columns)
+        self.assertEqual(set(pares.conjunto), {'validacion'})
         for archivo in (tabla, paises, pares):
             self.assertEqual(set(archivo.periodo), {'t-1'})
         self.assertEqual(set(tabla.objetivo), {CUPON, BONO})

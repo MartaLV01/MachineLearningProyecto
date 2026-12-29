@@ -223,3 +223,8 @@ __marimo__/
 src/machinelearningproyecto/MAL_Model_LinearRegression.py
 src/machinelearningproyecto/MAL_particiones_temporales.py
 src/machinelearningproyecto/MAL_utils.py
+
+# Documentos de Word locales
+*.[dD][oO][cC]
+*.[dD][oO][cC][xX]
+*.[dD][oO][cC][mM]
