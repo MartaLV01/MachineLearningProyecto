@@ -1,9 +1,10 @@
 """Sensibilidad del Ridge con inflación de cupón cero, sin cambiar el alpha elegido."""
 import pandas as pd
+import statsmodels.api as sm
 from sklearn.metrics import root_mean_squared_error as rmse
 
 from machinelearningproyecto.economicas_lag1.comun import (
-    ANTERIOR, BASE, CUPON, crear_ridge, particiones, predictores, preparar_datos, temporal,
+    ANTERIOR, BASE, CUPON, crear_ridge, evaluar, particiones, predictores, preparar_datos, temporal,
 )
 
 GRUPO = '4Var_Inflacion'
@@ -52,12 +53,48 @@ def analizar(train, val, alpha):
     return pd.DataFrame(filas).sort_values('cambio_por_exclusion', key=abs, ascending=False)
 
 
+def detalle_sin_dinamarca(train, val, alpha):
+    """Betas en unidades originales. Los valores p corresponden solo a OLS."""
+    t = train.loc[train[PAIS] != 'DK']
+    v = val.loc[val[PAIS] != 'DK']
+    columnas = predictores(GRUPO, ANTERIOR)
+    modelo = crear_ridge(alpha).fit(t[columnas], t[CUPON])
+    escala = modelo.named_steps['standardscaler']
+    ridge = modelo.named_steps['ridge']
+    beta = ridge.coef_ / escala.scale_
+    constante = ridge.intercept_ - escala.mean_ @ beta
+
+    ols = sm.OLS(t[CUPON], sm.add_constant(t[columnas])).fit()
+    agrupado = ols.get_robustcov_results(
+        cov_type='cluster', groups=t[PAIS].astype('category').cat.codes, use_t=True)
+    coef = pd.DataFrame({
+        'variable': ['Constante', *columnas],
+        'beta_Ridge': [constante, *beta],
+        'beta_OLS': ols.params.to_numpy(),
+        'p_OLS_clasico': ols.pvalues.to_numpy(),
+        'p_OLS_agrupado_por_pais': agrupado.pvalues,
+    })
+    predicciones = {
+        'Ridge': modelo.predict(v[columnas]),
+        'Persistencia': v[ANTERIOR],
+        'OLS': ols.predict(sm.add_constant(v[columnas])),
+    }
+    metricas = pd.DataFrame([
+        dict(modelo=nombre, n_train=len(t), **evaluar(v[CUPON], pred, v[ANTERIOR]))
+        for nombre, pred in predicciones.items()
+    ])
+    return coef, metricas
+
+
 def main():
     datos = preparar_datos(temporal.leer_csv('euribor_datos_variacion_1.csv'))
     train, val = particiones(datos, CUPON)
     metricas = pd.read_csv(BASE / 'metricas.csv')
     elegido = metricas.query("objetivo == @CUPON and modelo == 'Ridge' and grupo == @GRUPO")
     tabla = analizar(train, val, elegido.alpha.item())
+    coef, resumen = detalle_sin_dinamarca(train, val, elegido.alpha.item())
+    coef.to_csv(BASE / 'betas_sin_dinamarca.csv', index=False)
+    resumen.to_csv(BASE / 'metricas_sin_dinamarca.csv', index=False)
     tabla.to_csv(BASE / 'ridge_por_pais.csv', index=False, float_format='%.12g')
     print(tabla[['pais', 'RMSE_resto_modelo_completo', 'RMSE_resto_reentrenado',
                  'RMSE_resto_persistencia', 'diferencia_persistencia_resto']].round(6).to_string(index=False))
