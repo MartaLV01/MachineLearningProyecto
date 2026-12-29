@@ -1,6 +1,8 @@
-Mismos modelos que carpetas LinearRegression y Model_Tree pero con distintas target -> de rendimiento bce (`'Rendimiento BCE'`) a su variacion de mes a mes (`'Variación mensual Rendimiento BCE (%)'`)
+# Regresión lineal de la variación porcentual mensual
 
-Tampoco estan Regularizadas
+Estos cuatro ajustes históricos usan los indicadores del mismo mes. La columna
+`Rendimiento BCE` del CSV antiguo es la serie de cupón cero. El porcentaje de
+variación es inestable si el rendimiento anterior es cercano a cero.
 
-**Modelo antiguo**
-**No esta actualizado con la variable 'Rendimiento cupon 0 mes anterior'. Ni corregido funcion separacion variables**
+La [comparación principal](../economicas_lag1/README.md) predice el nivel del
+rendimiento a un mes y evalúa por separado el bono soberano a diez años.
