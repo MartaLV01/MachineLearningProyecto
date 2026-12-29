@@ -8,7 +8,7 @@ from sklearn.metrics import mean_absolute_error, r2_score, root_mean_squared_err
 
 from machinelearningproyecto import particiones_temporales as temporal
 from machinelearningproyecto.economicas_lag1.busqueda_bosque import optimizar_bosque
-from machinelearningproyecto.modelos_regularizados.busqueda_ridge import crear_ridge, optimizar_ridge
+from machinelearningproyecto.economicas_lag1.modelos_regularizados.busqueda_ridge import crear_ridge, optimizar_ridge
 
 BASE = Path(__file__).resolve().parent
 CUPON = 'Rendimiento cupon 0'
