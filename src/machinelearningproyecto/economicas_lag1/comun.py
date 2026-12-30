@@ -97,12 +97,11 @@ def ajustar(nombre, modelo, columnas, objetivo, train, val, folds):
     """Devolver el modelo ajustado y, si hay búsqueda, la tabla de candidatos."""
     X, y = train[columnas], train[objetivo]
     if nombre == 'Ridge':
-        # Solo el RMSE de validación decide la penalización.
-        ajuste, tabla = optimizar_ridge(modelo, X, y, val[columnas], val[objetivo])
-        return ajuste, tabla.assign(conjunto='validacion', periodo='t-1', n=len(val))
+        # Ridge y el bosque comparten los mismos índices temporales.
+        ajuste, tabla = optimizar_ridge(modelo, X, y, val[columnas], val[objetivo], folds)
+        return ajuste, tabla.assign(periodo='t-1', n_cv=len(train) + len(val))
     if nombre == 'RandomForest':
-        # El bosque elige sus parámetros con los bloques internos de entrenamiento.
-        return optimizar_bosque(modelo, X, y, folds)
+        return optimizar_bosque(modelo, X, y, val[columnas], val[objetivo], folds)
     return modelo.fit(X, y), None
 
 
@@ -119,9 +118,7 @@ def comparar(datos, objetivo, grupos=GRUPOS, familia=None, busquedas=None):
     train, val = particiones(datos, objetivo)
     anterior = OBJETIVOS[objetivo]
     filas, paises = [], []
-    folds = None
-    if familia in (None, 'RandomForest'):
-        _, folds = temporal.folds_temporales(train['Fecha'])
+    _, folds = temporal.folds_temporales(pd.concat([train.Fecha, val.Fecha], ignore_index=True))
 
     for nombre, grupo, columnas, modelo in configuraciones(grupos, anterior, familia):
         modelo, historial = ajustar(nombre, modelo, columnas, objetivo, train, val, folds)

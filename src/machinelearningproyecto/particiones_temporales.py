@@ -125,9 +125,11 @@ def separar_dataframe(df, features, target, variables_pais, *, devolver_folds=Fa
     X_test, y_test = test[features], test[target]
     # Si tu modelo codifica País ISO, usa train/val/test[variables_pais].
 
-    # Los bloques internos del bosque usan exclusivamente entrenamiento.
-    train['Fold'], folds = folds_temporales(train['Fecha'])
-    X_cv, y_cv = X_train, y_train
+    # Los cinco bloques originales cubren todo el periodo anterior al test.
+    # La validación también participa en la selección de hiperparámetros.
+    train_val = pd.concat([train, val], ignore_index=True)
+    train_val['Fold'], folds = folds_temporales(train_val['Fecha'])
+    X_cv, y_cv = train_val[features], train_val[target]
 
     # Mostrar los cortes para que se puedan comprobar al ejecutar un modelo.
     resumen_division = pd.DataFrame([
@@ -135,13 +137,13 @@ def separar_dataframe(df, features, target, variables_pais, *, devolver_folds=Fa
         'Fin': d['Fecha'].max()}
         for nombre, d in [('Train', train), ('Validación', val), ('Test', test)]
     ])
-    resumen_folds = train.groupby('Fold').agg(
+    resumen_folds = train_val.groupby('Fold').agg(
         Inicio=('Fecha', 'min'), Fin=('Fecha', 'max'),
         Filas=('Fecha', 'size'), Meses=('Mes', 'nunique'),
     )
     print('\nDIVISIÓN TEMPORAL TRAIN / VALIDACIÓN / TEST')
     print(resumen_division.to_string(index=False))
-    print('\nCINCO BLOQUES INTERNOS DE ENTRENAMIENTO')
+    print('\nCINCO BLOQUES DE ENTRENAMIENTO Y VALIDACIÓN')
     print(resumen_folds.to_string())
 
 

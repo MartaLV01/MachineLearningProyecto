@@ -1,29 +1,29 @@
 objetivo,modelo,grupo,conjunto,periodo,n,alpha,RMSE,RMSE_persistencia,diferencia_persistencia
-Bono soberano 10 años (% anual),Ridge,Solo_rendimiento_anterior,validacion,t-1,433,31.6227766017,0.201538782993,0.199684508669,0.00185427432414
-Bono soberano 10 años (% anual),Ridge,4Var_Inflacion,validacion,t-1,433,10,0.201742266296,0.199684508669,0.00205775762686
-Bono soberano 10 años (% anual),Ridge,6Var,validacion,t-1,433,10,0.201791066641,0.199684508669,0.00210655797266
+Bono soberano 10 años (% anual),Ridge,4Var_Inflacion,validacion,t-1,433,5.6234132519,0.201825485779,0.199684508669,0.00214097711023
+Bono soberano 10 años (% anual),Ridge,6Var,validacion,t-1,433,5.6234132519,0.202178960235,0.199684508669,0.00249445156592
 Bono soberano 10 años (% anual),LinearRegression,4Var_Inflacion,validacion,t-1,433,,0.202670900018,0.199684508669,0.00298639134918
 Bono soberano 10 años (% anual),LinearRegression,6Var,validacion,t-1,433,,0.203446148075,0.199684508669,0.0037616394065
+Bono soberano 10 años (% anual),Ridge,Solo_rendimiento_anterior,validacion,t-1,433,3.16227766017,0.211785363376,0.199684508669,0.012100854707
 Bono soberano 10 años (% anual),LinearRegression,4Var_Produccion,validacion,t-1,433,,0.212060710872,0.199684508669,0.012376202203
 Bono soberano 10 años (% anual),Ridge,4Var_Produccion,validacion,t-1,433,1e-06,0.212060710982,0.199684508669,0.0123762023133
 Bono soberano 10 años (% anual),LinearRegression,2Var,validacion,t-1,433,,0.212108726501,0.199684508669,0.0124242178318
 Bono soberano 10 años (% anual),Ridge,2Var,validacion,t-1,433,1e-06,0.212108726615,0.199684508669,0.0124242179466
 Bono soberano 10 años (% anual),LinearRegression,Solo_rendimiento_anterior,validacion,t-1,433,,0.213685780934,0.199684508669,0.0140012722651
-Bono soberano 10 años (% anual),RandomForest,4Var_Inflacion,validacion,t-1,433,,0.22518274755,0.199684508669,0.0254982388809
-Bono soberano 10 años (% anual),RandomForest,2Var,validacion,t-1,433,,0.226460202429,0.199684508669,0.0267756937599
-Bono soberano 10 años (% anual),RandomForest,6Var,validacion,t-1,433,,0.226702738201,0.199684508669,0.0270182295324
-Bono soberano 10 años (% anual),RandomForest,4Var_Produccion,validacion,t-1,433,,0.230646983308,0.199684508669,0.0309624746387
-Rendimiento cupon 0,Ridge,4Var_Inflacion,validacion,t-1,433,56.234132519,0.469995349477,0.47919124753,-0.00919589805266
-Rendimiento cupon 0,Ridge,6Var,validacion,t-1,433,56.234132519,0.470306709899,0.47919124753,-0.00888453763081
-Rendimiento cupon 0,Ridge,Solo_rendimiento_anterior,validacion,t-1,433,56.234132519,0.472097346086,0.47919124753,-0.00709390144382
-Rendimiento cupon 0,Ridge,4Var_Produccion,validacion,t-1,433,56.234132519,0.482713871631,0.47919124753,0.00352262410103
-Rendimiento cupon 0,Ridge,2Var,validacion,t-1,433,56.234132519,0.482761878586,0.47919124753,0.00357063105611
+Bono soberano 10 años (% anual),RandomForest,4Var_Inflacion,validacion,t-1,433,,0.225306856614,0.199684508669,0.0256223479454
+Bono soberano 10 años (% anual),RandomForest,6Var,validacion,t-1,433,,0.225872540128,0.199684508669,0.0261880314591
+Bono soberano 10 años (% anual),RandomForest,2Var,validacion,t-1,433,,0.226734263275,0.199684508669,0.0270497546064
+Bono soberano 10 años (% anual),RandomForest,4Var_Produccion,validacion,t-1,433,,0.230848755364,0.199684508669,0.031164246695
+Rendimiento cupon 0,Ridge,4Var_Inflacion,validacion,t-1,433,1e-06,0.486028897758,0.47919124753,0.00683765022881
 Rendimiento cupon 0,LinearRegression,4Var_Inflacion,validacion,t-1,433,,0.486028898418,0.47919124753,0.00683765088884
+Rendimiento cupon 0,Ridge,6Var,validacion,t-1,433,0.0177827941004,0.486878660161,0.47919124753,0.00768741263135
 Rendimiento cupon 0,LinearRegression,6Var,validacion,t-1,433,,0.48689058627,0.47919124753,0.00769933874035
+Rendimiento cupon 0,Ridge,Solo_rendimiento_anterior,validacion,t-1,433,1e-06,0.488586976297,0.47919124753,0.009395728767
 Rendimiento cupon 0,LinearRegression,Solo_rendimiento_anterior,validacion,t-1,433,,0.488586976943,0.47919124753,0.00939572941355
+Rendimiento cupon 0,Ridge,4Var_Produccion,validacion,t-1,433,1e-06,0.504722574229,0.47919124753,0.0255313266992
 Rendimiento cupon 0,LinearRegression,4Var_Produccion,validacion,t-1,433,,0.504722574883,0.47919124753,0.0255313273537
+Rendimiento cupon 0,Ridge,2Var,validacion,t-1,433,1e-06,0.505061810572,0.47919124753,0.0258705630425
 Rendimiento cupon 0,LinearRegression,2Var,validacion,t-1,433,,0.505061811231,0.47919124753,0.0258705637014
-Rendimiento cupon 0,RandomForest,4Var_Inflacion,validacion,t-1,433,,0.538532147935,0.47919124753,0.059340900405
+Rendimiento cupon 0,RandomForest,4Var_Inflacion,validacion,t-1,433,,0.508433751131,0.47919124753,0.0292425036019
+Rendimiento cupon 0,RandomForest,6Var,validacion,t-1,433,,0.509477555371,0.47919124753,0.0302863078419
 Rendimiento cupon 0,RandomForest,2Var,validacion,t-1,433,,0.601342224667,0.47919124753,0.122150977138
-Rendimiento cupon 0,RandomForest,6Var,validacion,t-1,433,,0.629189924421,0.47919124753,0.149998676891
-Rendimiento cupon 0,RandomForest,4Var_Produccion,validacion,t-1,433,,0.63379185314,0.47919124753,0.15460060561
+Rendimiento cupon 0,RandomForest,4Var_Produccion,validacion,t-1,433,,0.605709605991,0.47919124753,0.126518358462

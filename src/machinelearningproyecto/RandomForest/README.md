@@ -1,6 +1,6 @@
 # Random Forest
 
-> Los resultados que figuran a continuación son históricos. Para el análisis con todos los predictores en t−1 y la selección por bloques solo en entrenamiento, consulta [la comparación actual](../economicas_lag1/README.md).
+> Los resultados que figuran a continuación son históricos. Para el análisis con todos los predictores en t−1 y la selección por bloques de entrenamiento y validación, consulta [la comparación actual](../economicas_lag1/README.md).
 
 En esta carpeta estamos viendo que resultados obtenermos si hacemos un Random Forest
 
