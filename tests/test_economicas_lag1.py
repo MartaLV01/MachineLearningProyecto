@@ -90,46 +90,67 @@ class MetricasTest(unittest.TestCase):
                     self.assertEqual(modelo.named_steps['ridge'].alpha, 1.0)
                     self.assertFalse(hasattr(modelo.named_steps['standardscaler'], 'mean_'))
 
-    def test_folds_bosque_solo_en_entrenamiento(self):
+    def test_folds_originales_con_validacion(self):
         datos = preparar_datos(temporal.leer_csv('euribor_datos_variacion_1.csv'))
         for objetivo in OBJETIVOS:
             train, val = particiones(datos, objetivo)
-            bloques, folds = temporal.folds_temporales(train.Fecha)
+            cv = pd.concat([train, val], ignore_index=True)
+            bloques, folds = temporal.folds_temporales(cv.Fecha)
             self.assertEqual(len(folds), 4)
-            self.assertEqual(bloques.groupby(train.Fecha.dt.to_period('M')).nunique().max(), 1)
+            self.assertEqual(bloques.groupby(cv.Fecha.dt.to_period('M')).nunique().max(), 1)
+            tamanos = [328, 358, 317, 356, 329] if objetivo == CUPON else [326, 357, 317, 356, 329]
+            self.assertEqual(bloques.value_counts().sort_index().tolist(), tamanos)
             for i, (ajuste, interno) in enumerate(folds, start=2):
                 self.assertEqual(set(bloques.iloc[ajuste]), set(range(1, i)))
                 self.assertEqual(set(bloques.iloc[interno]), {i})
-                self.assertLess(train.iloc[ajuste].Fecha.max(), train.iloc[interno].Fecha.min())
-                self.assertLess(train.iloc[interno].Fecha.max(), val.Fecha.min())
+                self.assertLess(cv.iloc[ajuste].Fecha.max(), cv.iloc[interno].Fecha.min())
+            self.assertEqual(cv.iloc[folds[-1][1]].Fecha.max(), val.Fecha.max())
+            self.assertLess(cv.Fecha.max(), pd.Timestamp('2025-01-01'))
 
-    def test_api_original_reserva_validacion(self):
+    def test_api_original_incluye_validacion(self):
         df = temporal.leer_csv('euribor_datos_variacion_1.csv')
         df['Fecha'] = pd.to_datetime(df.Fecha, format='ISO8601')
         columnas = GRUPOS['6Var'] + [ANTERIOR]
-        X, y, X_val, _, _, _, X_cv, y_cv, folds = temporal.separar_dataframe(
+        X, y, X_val, y_val, _, _, X_cv, y_cv, folds = temporal.separar_dataframe(
             df, columnas, CUPON, columnas + ['País ISO'], devolver_folds=True)
-        pd.testing.assert_frame_equal(X_cv, X)
-        pd.testing.assert_series_equal(y_cv, y)
-        self.assertTrue(X_cv.index.intersection(X_val.index).empty)
-        train, _ = particiones(preparar_datos(df), CUPON)
-        _, comunes = temporal.folds_temporales(train.Fecha)
+        pd.testing.assert_frame_equal(X_cv, pd.concat([X, X_val], ignore_index=True))
+        pd.testing.assert_series_equal(y_cv, pd.concat([y, y_val], ignore_index=True))
+        train, val = particiones(preparar_datos(df), CUPON)
+        _, comunes = temporal.folds_temporales(pd.concat([train, val], ignore_index=True).Fecha)
         for actual, esperado in zip(folds, comunes, strict=True):
             for indices, referencia in zip(actual, esperado, strict=True):
                 self.assertEqual(indices.tolist(), referencia.tolist())
 
-    def test_ridge_usa_validacion_y_ajusta_solo_con_train(self):
-        from machinelearningproyecto.modelos_regularizados.busqueda_ridge import optimizar_ridge
+    def test_bosque_ajuste_final_solo_train(self):
+        from machinelearningproyecto.economicas_lag1 import busqueda_bosque
+        from sklearn.ensemble import RandomForestRegressor
 
-        train, val = (pd.DataFrame({'x': x}) for x in ([1., 2., 3., 4.], [10., 20.]))
-        _, _, _, modelo = next(configuraciones(['2Var'], ANTERIOR, 'Ridge'))
-        with patch.dict('machinelearningproyecto.modelos_regularizados.busqueda_ridge.ridge_param_grid',
-                        {'ridge__alpha': [0.001, 1000.0]}):
-            for y_val, esperado in [(val.x, 0.001), (pd.Series([2.5, 2.5]), 1000.0)]:
-                ajuste, tabla = optimizar_ridge(modelo, train, train.x, val, y_val)
-                self.assertEqual(ajuste.named_steps['ridge'].alpha, esperado)
-                self.assertEqual(ajuste.named_steps['standardscaler'].mean_[0], train.x.mean())
-                self.assertEqual(tabla.loc[tabla.seleccionado, 'alpha'].item(), esperado)
+        x = pd.DataFrame({'a': range(10)})
+        y = pd.Series([1.] * 7 + [100.] * 3)
+        _, folds = temporal.folds_temporales(pd.Series(pd.date_range('2019-01-01', periods=10, freq='MS')))
+        with patch.object(busqueda_bosque, 'PARAMETROS', {'n_estimators': [2], 'max_depth': [2]}):
+            modelo, _ = busqueda_bosque.optimizar_bosque(
+                RandomForestRegressor(random_state=42, bootstrap=False),
+                x[:7], y[:7], x[7:], y[7:], folds)
+        self.assertTrue((modelo.predict(x[7:]) == 1).all())
+
+    def test_ridge_usa_folds_y_reajusta_solo_con_train(self):
+        from machinelearningproyecto.economicas_lag1.modelos_regularizados import busqueda_ridge
+        from sklearn.metrics import root_mean_squared_error
+
+        x = pd.DataFrame({'x': range(15)})
+        y = x.x ** 2
+        _, folds = temporal.folds_temporales(pd.Series(pd.date_range('2019-01-01', periods=15, freq='MS')))
+        with patch.object(busqueda_ridge, 'ridge_param_grid', {'ridge__alpha': [0.001, 1000.0]}):
+            ajuste, tabla = busqueda_ridge.optimizar_ridge(
+                busqueda_ridge.crear_ridge(), x[:11], y[:11], x[11:], y[11:], folds)
+        for fila in tabla.itertuples():
+            for i, (tr, va) in enumerate(folds, 1):
+                modelo = busqueda_ridge.crear_ridge(fila.alpha).fit(x.iloc[tr], y.iloc[tr])
+                esperado = root_mean_squared_error(y.iloc[va], modelo.predict(x.iloc[va]))
+                self.assertAlmostEqual(getattr(fila, f'RMSE_fold_{i}'), esperado)
+        self.assertEqual(ajuste.named_steps['standardscaler'].mean_[0], x.x[:11].mean())
+        self.assertEqual(ajuste.named_steps['ridge'].alpha, tabla.loc[tabla.RMSE_CV.idxmin(), 'alpha'])
 
     def test_bosque_minimiza_rmse_interno(self):
         cv = pd.read_csv(BASE / 'bosque_cv.csv')
@@ -142,12 +163,11 @@ class MetricasTest(unittest.TestCase):
                 self.assertTrue(((tabla.RMSE_CV - medias).abs() < 1e-10).all())
                 self.assertAlmostEqual(tabla.loc[tabla.seleccionado, 'RMSE_CV'].item(), medias.min())
 
-    def test_alpha_minimiza_rmse_de_validacion(self):
+    def test_alpha_minimiza_rmse_medio_de_folds(self):
         grid = pd.read_csv(BASE / 'ridge_criterios_validacion.csv')
         tabla = pd.read_csv(BASE / 'metricas.csv')
         ridge = tabla[tabla.modelo == 'Ridge'].set_index(['objetivo', 'grupo'])
         self.assertEqual(len(ridge), len(OBJETIVOS) * (len(GRUPOS) + 1))
-        self.assertEqual(set(grid.conjunto), {'validacion'})
         self.assertEqual(set(grid.periodo), {'t-1'})
         for clave, fila in ridge.iterrows():
             grupo = grid[(grid.objetivo == clave[0]) & (grid.grupo == clave[1])]
@@ -155,9 +175,11 @@ class MetricasTest(unittest.TestCase):
             self.assertEqual(grupo.seleccionado.sum(), 1)
             elegido = grupo[grupo.seleccionado].iloc[0]
             self.assertEqual(elegido.alpha, fila.alpha)
-            self.assertEqual(elegido.n, fila.n)
-            self.assertEqual(elegido.RMSE, grupo.RMSE.min())
-            self.assertAlmostEqual(elegido.RMSE, fila.RMSE)
+            self.assertEqual(elegido.n_cv, 1688 if clave[0] == CUPON else 1685)
+            errores = grupo.filter(regex='^RMSE_fold_')
+            self.assertEqual(errores.shape[1], 4)
+            self.assertTrue(((grupo.RMSE_CV - errores.mean(axis=1)).abs() < 1e-10).all())
+            self.assertAlmostEqual(elegido.RMSE_CV, grupo.RMSE_CV.min())
             self.assertNotIn('media_errores', grupo.columns)
 
     def test_resultados_publicados(self):

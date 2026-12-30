@@ -1,411 +1,411 @@
-alpha,RMSE,seleccionado,conjunto,periodo,n,objetivo,grupo
-1e-06,0.488586976297,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-1.77827941004e-06,0.488586975793,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-3.16227766017e-06,0.488586974899,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-5.6234132519e-06,0.488586973307,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-1e-05,0.488586970478,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-1.77827941004e-05,0.488586965446,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-3.16227766017e-05,0.488586956498,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-5.6234132519e-05,0.488586940585,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.0001,0.488586912289,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.000177827941004,0.48858686197,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.000316227766017,0.488586772489,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.00056234132519,0.488586613368,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.001,0.488586330407,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.00177827941004,0.48858582723,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.00316227766017,0.488584932461,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.0056234132519,0.488583341373,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.01,0.488580512168,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.0177827941004,0.488575481667,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.0316227766017,0.488566537977,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.056234132519,0.488550639751,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.1,0.488522387726,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.177827941004,0.488472209271,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.316227766017,0.488383172551,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-0.56234132519,0.48822545565,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-1,0.487946936058,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-1.77827941004,0.487457798451,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-3.16227766017,0.486607399463,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-5.6234132519,0.48515647182,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-10,0.48276955573,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-17.7827941004,0.479131500608,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-31.6227766017,0.474547080885,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-56.234132519,0.472097346086,True,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-100,0.483722047687,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-177.827941004,0.540760130127,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-316.227766017,0.692203016157,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-562.34132519,0.968965990917,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-1000,1.35244749245,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-1778.27941004,1.7798719014,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-3162.27766017,2.17533575061,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-5623.4132519,2.48814462624,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-10000,2.70738167202,False,validacion,t-1,433,Rendimiento cupon 0,Solo_rendimiento_anterior
-1e-06,0.505061810572,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-1.77827941004e-06,0.505061810059,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-3.16227766017e-06,0.505061809147,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-5.6234132519e-06,0.505061807526,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-1e-05,0.505061804642,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-1.77827941004e-05,0.505061799514,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-3.16227766017e-05,0.505061790395,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-5.6234132519e-05,0.505061774178,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.0001,0.505061745341,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.000177827941004,0.50506169406,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.000316227766017,0.505061602869,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.00056234132519,0.505061440705,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.001,0.505061152335,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.00177827941004,0.505060639536,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.00316227766017,0.505059727651,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.0056234132519,0.50505810611,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.01,0.505055222703,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.0177827941004,0.505050095658,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.0316227766017,0.50504097979,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.056234132519,0.505024773818,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.1,0.504995969582,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.177827941004,0.504944793476,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.316227766017,0.504853933116,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-0.56234132519,0.504692816598,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-1,0.504407755976,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-1.77827941004,0.503905418928,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-3.16227766017,0.503026587546,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-5.6234132519,0.501509403264,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-10,0.4989550153,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-17.7827941004,0.494862524673,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-31.6227766017,0.488981419432,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-56.234132519,0.482761878586,True,validacion,t-1,433,Rendimiento cupon 0,2Var
-100,0.483847930283,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-177.827941004,0.515640870536,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-316.227766017,0.622532264541,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-562.34132519,0.844562024936,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-1000,1.181374886,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-1778.27941004,1.58933864844,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-3162.27766017,1.99984174052,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-5623.4132519,2.35049264581,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-10000,2.61175897886,False,validacion,t-1,433,Rendimiento cupon 0,2Var
-1e-06,0.486028897758,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-1.77827941004e-06,0.486028897245,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-3.16227766017e-06,0.486028896331,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-5.6234132519e-06,0.486028894707,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-1e-05,0.486028891818,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-1.77827941004e-05,0.486028886681,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-3.16227766017e-05,0.486028877546,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-5.6234132519e-05,0.486028861302,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.0001,0.486028832415,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.000177827941004,0.486028781047,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.000316227766017,0.486028689699,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.00056234132519,0.486028527258,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.001,0.486028238394,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.00177827941004,0.486027724722,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.00316227766017,0.486026811292,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.0056234132519,0.486025187029,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.01,0.486022298866,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.0177827941004,0.486017163627,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.0316227766017,0.486008034025,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.056234132519,0.485991806268,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.1,0.485962971637,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.177827941004,0.485911767845,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.316227766017,0.48582094148,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-0.56234132519,0.485660147824,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-1,0.485376486752,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-1.77827941004,0.484879224171,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-3.16227766017,0.484017457532,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-5.6234132519,0.482555303767,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-10,0.480172846366,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-17.7827941004,0.476599595535,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-31.6227766017,0.472214508563,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-56.234132519,0.469995349477,True,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-100,0.480486228578,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-177.827941004,0.529754390049,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-316.227766017,0.658491978054,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-562.34132519,0.895921657217,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-1000,1.23318326933,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-1778.27941004,1.6250638402,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-3162.27766017,2.01161827139,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-5623.4132519,2.34381389044,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-10000,2.59776550398,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Inflacion
-1e-06,0.504722574229,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-1.77827941004e-06,0.504722573719,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-3.16227766017e-06,0.504722572814,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-5.6234132519e-06,0.504722571203,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-1e-05,0.504722568338,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-1.77827941004e-05,0.504722563244,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-3.16227766017e-05,0.504722554185,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-5.6234132519e-05,0.504722538076,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.0001,0.50472250943,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.000177827941004,0.504722458489,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.000316227766017,0.504722367902,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.00056234132519,0.504722206813,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.001,0.504721920353,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.00177827941004,0.504721410952,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.00316227766017,0.50472050511,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.0056234132519,0.504718894315,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.01,0.504716030018,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.0177827941004,0.504710936958,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.0316227766017,0.50470188153,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.056234132519,0.504685783058,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.1,0.504657170045,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.177827941004,0.504606334179,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.316227766017,0.504516079464,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-0.56234132519,0.504356041853,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-1,0.504072905822,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-1.77827941004,0.503574010046,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-3.16227766017,0.502701356947,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-5.6234132519,0.501195340847,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-10,0.498661362536,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-17.7827941004,0.494606763812,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-31.6227766017,0.488797284455,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-56.234132519,0.482713871631,True,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-100,0.484044516298,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-177.827941004,0.516176961559,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-316.227766017,0.623215588114,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-562.34132519,0.844631106628,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-1000,1.17974980605,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-1778.27941004,1.58544032176,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-3162.27766017,1.99434376196,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-5623.4132519,2.34488301138,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-10000,2.60717732878,False,validacion,t-1,433,Rendimiento cupon 0,4Var_Produccion
-1e-06,0.486890585599,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-1.77827941004e-06,0.486890585077,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-3.16227766017e-06,0.486890584149,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-5.6234132519e-06,0.486890582498,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-1e-05,0.486890579562,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-1.77827941004e-05,0.486890574341,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-3.16227766017e-05,0.486890565058,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-5.6234132519e-05,0.486890548549,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.0001,0.486890519191,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.000177827941004,0.486890466985,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.000316227766017,0.486890374148,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.00056234132519,0.486890209059,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.001,0.486889915486,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.00177827941004,0.48688939344,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.00316227766017,0.486888465119,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.0056234132519,0.486886814377,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.01,0.486883879127,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.0177827941004,0.486878660161,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.0316227766017,0.486869381685,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.056234132519,0.486852889247,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.1,0.486823584114,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.177827941004,0.486771544196,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.316227766017,0.486679232711,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-0.56234132519,0.486515803566,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-1,0.486227472821,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-1.77827941004,0.485721958064,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-3.16227766017,0.484845670669,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-5.6234132519,0.483358129434,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-10,0.480931638287,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-17.7827941004,0.477282404298,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-31.6227766017,0.47276493401,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-56.234132519,0.470306709899,True,validacion,t-1,433,Rendimiento cupon 0,6Var
-100,0.480354588249,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-177.827941004,0.528877989723,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-316.227766017,0.656652451769,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-562.34132519,0.893079190964,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-1000,1.22929842329,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-1778.27941004,1.62020511756,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-3162.27766017,2.00624730447,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-5623.4132519,2.33870506524,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-10000,2.59358132042,False,validacion,t-1,433,Rendimiento cupon 0,6Var
-1e-06,0.213685780309,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-1.77827941004e-06,0.213685779823,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-3.16227766017e-06,0.213685778959,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-5.6234132519e-06,0.213685777422,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-1e-05,0.213685774688,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-1.77827941004e-05,0.213685769828,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-3.16227766017e-05,0.213685761184,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-5.6234132519e-05,0.213685745813,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.0001,0.21368571848,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.000177827941004,0.213685669873,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.000316227766017,0.213685583437,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.00056234132519,0.21368542973,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.001,0.213685156398,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.00177827941004,0.213684670345,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.00316227766017,0.213683806028,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.0056234132519,0.213682269103,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.01,0.213679536242,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.0177827941004,0.213674677156,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.0316227766017,0.213666038566,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.056234132519,0.21365068377,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.1,0.213623400891,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.177827941004,0.213574954644,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.316227766017,0.213489026165,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-0.56234132519,0.21333692526,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-1,0.213068675522,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-1.77827941004,0.212598710328,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-3.16227766017,0.211785363376,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-5.6234132519,0.21041012244,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-10,0.208191128788,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-17.7827941004,0.204968635267,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-31.6227766017,0.201538782993,True,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-56.234132519,0.202497797498,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-100,0.222910311255,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-177.827941004,0.292184870132,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-316.227766017,0.43808611317,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-562.34132519,0.668451980847,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-1000,0.966072438369,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-1778.27941004,1.28801557099,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-3162.27766017,1.58198823665,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-5623.4132519,1.81306602988,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-10000,1.97450311967,False,validacion,t-1,433,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
-1e-06,0.212108726615,True,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-1.77827941004e-06,0.212108726705,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-3.16227766017e-06,0.212108726864,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-5.6234132519e-06,0.212108727146,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-1e-05,0.212108727649,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-1.77827941004e-05,0.212108728542,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-3.16227766017e-05,0.212108730131,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-5.6234132519e-05,0.212108732956,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.0001,0.212108737981,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.000177827941004,0.212108746915,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.000316227766017,0.212108762804,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.00056234132519,0.212108791059,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.001,0.212108841305,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.00177827941004,0.212108930662,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.00316227766017,0.212109089581,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.0056234132519,0.212109372235,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.01,0.212109875038,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.0177827941004,0.21211076968,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.0316227766017,0.212112362247,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.056234132519,0.212115199469,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.1,0.212120261253,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.177827941004,0.212129314372,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.316227766017,0.21214557705,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-0.56234132519,0.212175012827,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-1,0.212228981868,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-1.77827941004,0.212330042758,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-3.16227766017,0.212525588887,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-5.6234132519,0.212921941169,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-10,0.213772561296,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-17.7827941004,0.215703605877,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-31.6227766017,0.220242083634,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-56.234132519,0.230788460868,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-100,0.253486212371,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-177.827941004,0.296126681028,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-316.227766017,0.36628060959,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-562.34132519,0.477859564945,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-1000,0.658783434869,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-1778.27941004,0.923864815898,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-3162.27766017,1.23924630851,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-5623.4132519,1.54197071458,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-10000,1.78535065935,False,validacion,t-1,433,Bono soberano 10 años (% anual),2Var
-1e-06,0.202670899788,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-1.77827941004e-06,0.202670899609,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-3.16227766017e-06,0.202670899291,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-5.6234132519e-06,0.202670898726,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-1e-05,0.20267089772,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-1.77827941004e-05,0.202670895931,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-3.16227766017e-05,0.20267089275,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-5.6234132519e-05,0.202670887093,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.0001,0.202670877034,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.000177827941004,0.202670859147,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.000316227766017,0.202670827338,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.00056234132519,0.202670770776,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.001,0.202670670195,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.00177827941004,0.202670491349,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.00316227766017,0.202670173355,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.0056234132519,0.202669608012,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.01,0.202668603115,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.0177827941004,0.20266681752,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.0316227766017,0.202663646636,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.056234132519,0.202658021841,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.1,0.20264806338,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.177827941004,0.202630493439,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.316227766017,0.202599687859,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-0.56234132519,0.202546289559,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-1,0.202455678824,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-1.77827941004,0.202308147212,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-3.16227766017,0.202087993821,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-5.6234132519,0.201825485779,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-10,0.201742266296,True,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-17.7827941004,0.202678528889,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-31.6227766017,0.207127196822,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-56.234132519,0.22097562534,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-100,0.254380592665,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-177.827941004,0.318651752248,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-316.227766017,0.421307005636,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-562.34132519,0.565595960426,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-1000,0.752880718431,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-1778.27941004,0.981778409259,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-3162.27766017,1.24093234856,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-5623.4132519,1.50311833374,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-10000,1.73440273139,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Inflacion
-1e-06,0.212060710982,True,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-1.77827941004e-06,0.212060711068,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-3.16227766017e-06,0.212060711221,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-5.6234132519e-06,0.212060711492,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-1e-05,0.212060711975,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-1.77827941004e-05,0.212060712834,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-3.16227766017e-05,0.212060714361,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-5.6234132519e-05,0.212060717077,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.0001,0.212060721906,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.000177827941004,0.212060730493,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.000316227766017,0.212060745764,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.00056234132519,0.212060772921,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.001,0.212060821214,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.00177827941004,0.212060907099,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.00316227766017,0.212061059842,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.0056234132519,0.212061331512,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.01,0.21206181478,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.0177827941004,0.212062674676,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.0316227766017,0.212064205423,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.056234132519,0.212066932618,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.1,0.212071798451,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.177827941004,0.212080502182,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.316227766017,0.212096140611,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-0.56234132519,0.212124457019,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-1,0.212176406259,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-1.77827941004,0.212273783453,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-3.16227766017,0.212462491488,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-5.6234132519,0.212845793414,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-10,0.213670500011,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-17.7827941004,0.215547546129,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-31.6227766017,0.21996867264,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-56.234132519,0.23025866316,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-100,0.252434009051,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-177.827941004,0.294166898382,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-316.227766017,0.363020711257,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-562.34132519,0.472855915304,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-1000,0.651236574216,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-1778.27941004,0.913276753369,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-3162.27766017,1.22683675432,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-5623.4132519,1.53018581361,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-10000,1.77599989974,False,validacion,t-1,433,Bono soberano 10 años (% anual),4Var_Produccion
-1e-06,0.203446147767,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-1.77827941004e-06,0.203446147527,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-3.16227766017e-06,0.203446147101,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-5.6234132519e-06,0.203446146343,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-1e-05,0.203446144994,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-1.77827941004e-05,0.203446142596,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-3.16227766017e-05,0.203446138331,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-5.6234132519e-05,0.203446130748,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.0001,0.203446117262,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.000177827941004,0.20344609328,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.000316227766017,0.203446050635,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.00056234132519,0.203445974802,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.001,0.203445839953,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.00177827941004,0.203445600169,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.00316227766017,0.203445173813,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.0056234132519,0.203444415776,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.01,0.203443068235,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.0177827941004,0.203440673381,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.0316227766017,0.203436419249,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.056234132519,0.203428868718,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.1,0.203415487602,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.177827941004,0.203391837036,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.316227766017,0.203350236746,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-0.56234132519,0.20327770018,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-1,0.203153237507,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-1.77827941004,0.202946073321,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-3.16227766017,0.202621624371,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-5.6234132519,0.202178960235,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-10,0.201791066641,True,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-17.7827941004,0.20222993524,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-31.6227766017,0.205911806361,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-56.234132519,0.21867909974,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-100,0.250734388845,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-177.827941004,0.313510431326,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-316.227766017,0.414631733097,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-562.34132519,0.557424937586,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-1000,0.743355197959,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-1778.27941004,0.971247979168,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-3162.27766017,1.23012493246,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-5623.4132519,1.49313321746,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
-10000,1.72625430032,False,validacion,t-1,433,Bono soberano 10 años (% anual),6Var
+alpha,RMSE_CV,desviacion_CV,RMSE_fold_1,RMSE_fold_2,RMSE_fold_3,RMSE_fold_4,seleccionado,periodo,n_cv,objetivo,grupo
+1e-06,0.371599241895,0.107311025371,0.340551020203,0.239949115156,0.367709046002,0.53818778622,True,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+1.77827941004e-06,0.37159924202,0.107311025051,0.340551019967,0.239949115662,0.367709046685,0.538187785767,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+3.16227766017e-06,0.371599242243,0.107311024481,0.340551019547,0.239949116563,0.3677090479,0.53818778496,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+5.6234132519e-06,0.371599242638,0.107311023468,0.340551018801,0.239949118165,0.36770905006,0.538187783526,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+1e-05,0.371599243341,0.107311021665,0.340551017473,0.239949121014,0.367709053901,0.538187780975,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+1.77827941004e-05,0.371599244591,0.10731101846,0.340551015113,0.239949126079,0.367709060732,0.538187776439,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+3.16227766017e-05,0.371599246814,0.107311012761,0.340551010915,0.239949135087,0.367709072879,0.538187768374,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+5.6234132519e-05,0.371599250767,0.107311002625,0.340551003451,0.239949151106,0.36770909448,0.538187754031,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.0001,0.371599257797,0.107310984602,0.340550990177,0.239949179593,0.367709132892,0.538187728525,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.000177827941004,0.371599270298,0.107310952551,0.340550966572,0.239949230249,0.3677092012,0.538187683169,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.000316227766017,0.371599292528,0.107310895556,0.340550924598,0.239949320331,0.367709322671,0.538187602513,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.00056234132519,0.371599332061,0.107310794202,0.340550849957,0.239949480522,0.367709538681,0.538187459085,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.001,0.371599402365,0.107310613967,0.340550717232,0.239949765388,0.36770992281,0.538187204031,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.00177827941004,0.371599527395,0.107310293459,0.34055048123,0.239950271962,0.367710605909,0.538186750478,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.00316227766017,0.371599749762,0.107309723504,0.340550061618,0.239951172806,0.367711820676,0.538185943948,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.0056234132519,0.371600145288,0.107308709964,0.340549315639,0.239952774799,0.36771398096,0.538184509754,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.01,0.371600848945,0.107306907599,0.340547989737,0.239955623717,0.367717822831,0.538181959493,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.0177827941004,0.371602101192,0.107303702467,0.340545633992,0.239960690293,0.367724655638,0.538177424846,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.0316227766017,0.371604331041,0.107298002777,0.340541451389,0.239969701357,0.367736809085,0.538169362333,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.056234132519,0.371608305831,0.107287866908,0.340534034329,0.239985729584,0.367758430187,0.538155029224,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.1,0.371615404132,0.107269841787,0.340520910394,0.240014245006,0.367796906605,0.538129554524,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.177827941004,0.371628121743,0.107237785835,0.340497779881,0.240064993692,0.367865417094,0.538084296305,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.316227766017,0.371651036784,0.107180774311,0.340457302702,0.240155366255,0.367987527936,0.538003950243,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+0.56234132519,0.37169273143,0.107079369694,0.34038739039,0.24031647501,0.368205558797,0.537861501525,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+1,0.371769853986,0.106898974977,0.340269576778,0.240604232887,0.368596062146,0.537609544131,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+1.77827941004,0.371916351546,0.106577972045,0.340080501238,0.241119897675,0.369299227729,0.537165779544,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+3.16227766017,0.372206075332,0.106006519962,0.339807993453,0.242049173686,0.370576953947,0.536390180243,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+5.6234132519,0.372811606998,0.104988679302,0.339519898639,0.243739333247,0.372933527466,0.535053668638,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+10,0.374162509765,0.103175780956,0.339600591841,0.246857468,0.377380447552,0.532811531667,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+17.7827941004,0.377367246818,0.0999599552906,0.341459043779,0.252723595937,0.386039811433,0.529246536121,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+31.6227766017,0.385254880038,0.0943938393257,0.349306175578,0.263993643499,0.40349964843,0.524220052645,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+56.234132519,0.404465055551,0.0858093278306,0.373221652208,0.285861159629,0.43949621189,0.519281198476,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+100,0.44794752572,0.0783151248808,0.429941207985,0.327312695633,0.512505668676,0.522030530586,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+177.827941004,0.534620910206,0.0892247604687,0.532850983458,0.400076800925,0.649938416612,0.555617439829,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+316.227766017,0.682699163039,0.130026787269,0.67571096102,0.512171765253,0.878095462507,0.664818463377,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+562.34132519,0.896040910696,0.196738858586,0.831969390727,0.658499495617,1.20306589356,0.890628862882,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+1000,1.15323104683,0.294010299053,0.972003991168,0.818075417853,1.59482105867,1.22802371963,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+1778.27941004,1.41439405502,0.415941589599,1.07925908387,0.964107105726,1.99218883635,1.62202119415,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+3162.27766017,1.6409920516,0.539199289782,1.15252801496,1.07879298318,2.3341510581,1.99849615017,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+5623.4132519,1.81278753367,0.642179065416,1.19887466508,1.15877965476,2.59018601492,2.30330979992,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+10000,1.93004686177,0.716751993077,1.22680367309,1.21011699614,2.76282108061,2.52044569722,False,t-1,1688,Rendimiento cupon 0,Solo_rendimiento_anterior
+1e-06,0.369022083026,0.111797582031,0.338415900081,0.235596654638,0.356691375087,0.545384402298,True,t-1,1688,Rendimiento cupon 0,2Var
+1.77827941004e-06,0.369022083177,0.111797581619,0.338415899636,0.235596655515,0.356691375676,0.545384401879,False,t-1,1688,Rendimiento cupon 0,2Var
+3.16227766017e-06,0.369022083445,0.111797580885,0.338415898845,0.235596657075,0.356691376723,0.545384401136,False,t-1,1688,Rendimiento cupon 0,2Var
+5.6234132519e-06,0.369022083921,0.111797579581,0.338415897439,0.235596659849,0.356691378585,0.545384399813,False,t-1,1688,Rendimiento cupon 0,2Var
+1e-05,0.369022084769,0.111797577262,0.338415894937,0.235596664781,0.356691381897,0.545384397462,False,t-1,1688,Rendimiento cupon 0,2Var
+1.77827941004e-05,0.369022086277,0.111797573138,0.338415890489,0.235596673553,0.356691387786,0.54538439328,False,t-1,1688,Rendimiento cupon 0,2Var
+3.16227766017e-05,0.369022088958,0.111797565804,0.338415882578,0.235596689151,0.356691398258,0.545384385844,False,t-1,1688,Rendimiento cupon 0,2Var
+5.6234132519e-05,0.369022093725,0.111797552762,0.338415868512,0.23559671689,0.35669141688,0.54538437262,False,t-1,1688,Rendimiento cupon 0,2Var
+0.0001,0.369022102203,0.111797529569,0.338415843497,0.235596766216,0.356691449996,0.545384349104,False,t-1,1688,Rendimiento cupon 0,2Var
+0.000177827941004,0.36902211728,0.111797488326,0.338415799014,0.235596853933,0.356691508885,0.545384307287,False,t-1,1688,Rendimiento cupon 0,2Var
+0.000316227766017,0.36902214409,0.111797414985,0.338415719912,0.235597009918,0.356691613607,0.545384232924,False,t-1,1688,Rendimiento cupon 0,2Var
+0.00056234132519,0.369022191768,0.111797284564,0.338415579249,0.235597287305,0.356691799833,0.545384100686,False,t-1,1688,Rendimiento cupon 0,2Var
+0.001,0.369022276557,0.111797052636,0.338415329118,0.235597780582,0.356692130997,0.545383865531,False,t-1,1688,Rendimiento cupon 0,2Var
+0.00177827941004,0.369022427348,0.1117966402,0.338414884337,0.235598657786,0.356692719906,0.545383447364,False,t-1,1688,Rendimiento cupon 0,2Var
+0.00316227766017,0.369022695538,0.111795906759,0.338414093462,0.235600217757,0.356693767176,0.545382703757,False,t-1,1688,Rendimiento cupon 0,2Var
+0.0056234132519,0.369023172586,0.11179460245,0.338412687292,0.235602992005,0.356695629593,0.545381381455,False,t-1,1688,Rendimiento cupon 0,2Var
+0.01,0.369024021325,0.111792282883,0.338410187438,0.235607925973,0.356698941739,0.545379030149,False,t-1,1688,Rendimiento cupon 0,2Var
+0.0177827941004,0.369025531928,0.111788157594,0.338405744246,0.235616701782,0.356704832439,0.545374849245,False,t-1,1688,Rendimiento cupon 0,2Var
+0.0316227766017,0.369028222341,0.111780820254,0.338397850108,0.235632313423,0.356715310222,0.545367415609,False,t-1,1688,Rendimiento cupon 0,2Var
+0.056234132519,0.369033019726,0.111767767916,0.338383834569,0.235660093616,0.356733950456,0.545354200261,False,t-1,1688,Rendimiento cupon 0,2Var
+0.1,0.369041592146,0.11174454301,0.338358981947,0.235709552471,0.356767122682,0.545330711483,False,t-1,1688,Rendimiento cupon 0,2Var
+0.177827941004,0.369056966819,0.111703197825,0.338315011034,0.235797686892,0.356826190152,0.545288979197,False,t-1,1688,Rendimiento cupon 0,2Var
+0.316227766017,0.369084718984,0.111629533404,0.338237525201,0.235954990389,0.356931474815,0.545214885531,False,t-1,1688,Rendimiento cupon 0,2Var
+0.56234132519,0.369135366284,0.111498094436,0.338101959715,0.23623652949,0.357119476655,0.545083499275,False,t-1,1688,Rendimiento cupon 0,2Var
+1,0.36922949826,0.111262976398,0.337867875644,0.236742842353,0.357456238643,0.544851036401,False,t-1,1688,Rendimiento cupon 0,2Var
+1.77827941004,0.369409573465,0.11084059976,0.337473432498,0.237660739371,0.358062747482,0.544441374508,False,t-1,1688,Rendimiento cupon 0,2Var
+3.16227766017,0.369768913422,0.110076556406,0.336839475401,0.239346464357,0.359165090859,0.54372462307,False,t-1,1688,Rendimiento cupon 0,2Var
+5.6234132519,0.370526205175,0.108680076436,0.33591707434,0.242502307121,0.361198429662,0.542487009577,False,t-1,1688,Rendimiento cupon 0,2Var
+10,0.372218015711,0.106094038134,0.334879903691,0.248556749454,0.365033223824,0.540402185876,False,t-1,1688,Rendimiento cupon 0,2Var
+17.7827941004,0.376170254569,0.101256908989,0.334711624015,0.260433169284,0.372479872213,0.537056352764,False,t-1,1688,Rendimiento cupon 0,2Var
+31.6227766017,0.385491551638,0.0923018483293,0.338609519727,0.28376609316,0.387371412992,0.532219180674,False,t-1,1688,Rendimiento cupon 0,2Var
+56.234132519,0.406563688091,0.0767977109913,0.354215244575,0.327582270405,0.417504932986,0.526952304396,False,t-1,1688,Rendimiento cupon 0,2Var
+100,0.449855347949,0.0549805079184,0.394363300924,0.40144767022,0.476594319266,0.527016101384,False,t-1,1688,Rendimiento cupon 0,2Var
+177.827941004,0.528111493857,0.0419565841091,0.471908626826,0.507586373984,0.582565624116,0.550385350502,False,t-1,1688,Rendimiento cupon 0,2Var
+316.227766017,0.65215288496,0.0592866178226,0.590052500465,0.634914629706,0.74995432648,0.633690083188,False,t-1,1688,Rendimiento cupon 0,2Var
+562.34132519,0.825753541089,0.096555863936,0.73616573697,0.765038579911,0.985416454478,0.816393392998,False,t-1,1688,Rendimiento cupon 0,2Var
+1000,1.04219970201,0.169948439858,0.885030264777,0.885755790202,1.29167862953,1.10633412352,False,t-1,1688,Rendimiento cupon 0,2Var
+1778.27941004,1.28320724872,0.288034165233,1.01237059522,0.993559439192,1.65708429821,1.46981466226,False,t-1,1688,Rendimiento cupon 0,2Var
+3162.27766017,1.51838948173,0.427677936187,1.10683993886,1.08511665256,2.03480300152,1.84679833399,False,t-1,1688,Rendimiento cupon 0,2Var
+5623.4132519,1.71690315521,0.557793445961,1.17001146437,1.15602089649,2.36372322982,2.17785703017,False,t-1,1688,Rendimiento cupon 0,2Var
+10000,1.86387879576,0.659413291457,1.20943163224,1.20565120214,2.61016447045,2.4302678782,False,t-1,1688,Rendimiento cupon 0,2Var
+1e-06,0.362126829132,0.104468414725,0.338769084745,0.244028180565,0.334985806415,0.530724244802,True,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+1.77827941004e-06,0.362126829158,0.104468414417,0.338769084304,0.244028181142,0.33498580675,0.530724244435,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+3.16227766017e-06,0.362126829204,0.10446841387,0.338769083521,0.244028182166,0.334985807346,0.530724243784,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+5.6234132519e-06,0.362126829287,0.104468412897,0.338769082129,0.244028183988,0.334985808404,0.530724242625,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+1e-05,0.362126829433,0.104468411166,0.338769079653,0.244028187228,0.334985810287,0.530724240564,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+1.77827941004e-05,0.362126829693,0.104468408087,0.33876907525,0.24402819299,0.334985813636,0.530724236899,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+3.16227766017e-05,0.362126830157,0.104468402613,0.338769067419,0.244028203235,0.33498581959,0.530724230382,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+5.6234132519e-05,0.36212683098,0.104468392879,0.338769053495,0.244028221455,0.334985830178,0.530724218793,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.0001,0.362126832445,0.104468375568,0.338769028734,0.244028253854,0.334985849007,0.530724198184,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.000177827941004,0.362126835049,0.104468344785,0.338768984702,0.24402831147,0.33498588249,0.530724161535,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.000316227766017,0.362126839682,0.104468290044,0.338768906401,0.244028413929,0.334985942033,0.530724096364,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.00056234132519,0.362126847921,0.104468192698,0.338768767163,0.244028596131,0.334986047919,0.530723980473,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.001,0.362126862579,0.104468019587,0.338768519566,0.244028920146,0.334986236219,0.530723774386,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.00177827941004,0.362126888662,0.104467711739,0.33876807929,0.244029496363,0.334986571083,0.530723407911,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.00316227766017,0.3621269351,0.104467164277,0.338767296426,0.244030521128,0.334987166615,0.530722756232,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.0056234132519,0.362127017856,0.104466190661,0.338765904496,0.244032343726,0.334988225791,0.530721597411,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.01,0.362127165573,0.104464459062,0.338763429947,0.244035585701,0.334990109792,0.53071953685,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.0177827941004,0.362127430008,0.10446137904,0.338759031702,0.244041353645,0.334993461618,0.530715873066,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.0316227766017,0.36212790579,0.104455899517,0.338751217327,0.244051619525,0.334999426991,0.530709359314,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.056234132519,0.362128769383,0.104446147863,0.338737343101,0.244069903153,0.335010050553,0.530697780723,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.1,0.362130360455,0.104428782907,0.338712740109,0.244102505085,0.33502899108,0.530677205545,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.177827941004,0.36213336467,0.104397828078,0.338669207854,0.244160759915,0.335062827015,0.530640663897,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.316227766017,0.362139258641,0.104342545138,0.338592485506,0.244265234417,0.335123484191,0.53057583045,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+0.56234132519,0.36215147705,0.104243493103,0.338458225555,0.244453790625,0.335232886577,0.530461005442,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+1,0.362178658501,0.104065026006,0.338226299558,0.244797775589,0.335432270154,0.530258288702,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+1.77827941004,0.362244016701,0.103740457283,0.337835184856,0.245436450437,0.335801981978,0.529902449534,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+3.16227766017,0.362412821382,0.103141326608,0.337205581309,0.246654850726,0.336506565933,0.52928428756,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+5.6234132519,0.362872377792,0.102011052948,0.336286227718,0.249068286499,0.337904177844,0.528230819108,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+10,0.36415617007,0.0998210104011,0.335241082666,0.25406114075,0.340822571524,0.526499885342,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+17.7827941004,0.367719252929,0.0954872629649,0.335024299724,0.264745732146,0.347247781758,0.523859198089,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+31.6227766017,0.377165363058,0.0870046507089,0.338768221857,0.287539015511,0.361877020681,0.520477194182,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+56.234132519,0.399978819588,0.0718089615692,0.354051425573,0.332901243753,0.394706230492,0.518256378533,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+100,0.447911679989,0.050864242889,0.393860982476,0.411022843311,0.462305562495,0.524457331675,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+177.827941004,0.53346691899,0.0417348173546,0.471562081395,0.521621634136,0.58207057661,0.558613383821,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+316.227766017,0.664444612728,0.0619341566469,0.59055677923,0.648784953427,0.762271848346,0.65616486991,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+562.34132519,0.841258616166,0.102910611092,0.737561204258,0.772022512448,1.00474025499,0.85071049297,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+1000,1.05687928343,0.18222137026,0.886726078525,0.883265757054,1.3143107603,1.14321453785,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+1778.27941004,1.29389602893,0.301729416787,1.01383448815,0.985048935793,1.68036904154,1.49633165025,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+3162.27766017,1.52314442803,0.437271512879,1.10788857345,1.07562623619,2.05434632872,1.85471657375,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+5623.4132519,1.71654997409,0.561862834834,1.17068744127,1.14837567558,2.37708749823,2.17004928129,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+10000,1.86107531672,0.659844221398,1.20984214894,1.20040710481,2.61813942311,2.41591259,False,t-1,1688,Rendimiento cupon 0,4Var_Inflacion
+1e-06,0.36897573713,0.111747063994,0.337989814874,0.23616114423,0.356180489543,0.545571499873,True,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+1.77827941004e-06,0.368975737289,0.111747063565,0.337989814396,0.236161145174,0.35618049013,0.545571499457,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+3.16227766017e-06,0.368975737573,0.111747062804,0.337989813548,0.236161146852,0.356180491174,0.545571498719,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+5.6234132519e-06,0.368975738079,0.11174706145,0.337989812039,0.236161149837,0.356180493031,0.545571497407,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+1e-05,0.368975738977,0.111747059042,0.337989809355,0.236161155145,0.356180496334,0.545571495073,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+1.77827941004e-05,0.368975740574,0.111747054761,0.337989804584,0.236161164583,0.356180502206,0.545571490922,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+3.16227766017e-05,0.368975743414,0.111747047147,0.337989796098,0.236161181368,0.356180512649,0.545571483542,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+5.6234132519e-05,0.368975748465,0.111747033607,0.337989781008,0.236161211216,0.356180531219,0.545571470416,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.0001,0.368975757447,0.111747009529,0.337989754174,0.236161264294,0.356180564243,0.545571447076,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.000177827941004,0.368975773419,0.111746966713,0.337989706456,0.236161358682,0.356180622967,0.545571405571,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.000316227766017,0.368975801823,0.111746890573,0.337989621601,0.23616152653,0.356180727396,0.545571331763,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.00056234132519,0.368975852334,0.111746755174,0.337989470708,0.236161825013,0.356180913101,0.545571200512,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.001,0.368975942161,0.111746514395,0.337989202388,0.236162355806,0.356181243339,0.545570967113,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.00177827941004,0.368976101915,0.111746086219,0.337988725268,0.236163299721,0.356181830602,0.545570552068,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.00316227766017,0.368976386047,0.111745324787,0.337987876908,0.236164978324,0.356182874944,0.545569814013,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.0056234132519,0.368976891462,0.1117439707,0.337986368575,0.236167963534,0.356184732154,0.545568501584,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.01,0.368977790696,0.111741562602,0.337983687256,0.236173272654,0.35618803504,0.545566167835,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.0177827941004,0.36897939126,0.111737279848,0.337978922018,0.236182715593,0.356193909276,0.545562018152,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.0316227766017,0.368982242168,0.111729662389,0.337970457258,0.236199513596,0.356204357779,0.54555464004,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.056234132519,0.368987326607,0.111716111597,0.337955433515,0.236229403528,0.356222945947,0.545541523437,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.1,0.368996414695,0.111691999271,0.337928808645,0.236282614259,0.356256025591,0.545518210285,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.177827941004,0.369012722824,0.111649072744,0.337881751371,0.236377421087,0.356314928438,0.545476790401,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.316227766017,0.369042186904,0.111572585868,0.337798983142,0.236546591511,0.356419920407,0.545403252556,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+0.56234132519,0.369096042436,0.111436094553,0.337654674816,0.236849237412,0.356607401914,0.545272855603,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+1,0.369196395964,0.111191884781,0.33740709697,0.237393092971,0.356943239113,0.545042154802,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+1.77827941004,0.369389155828,0.110752989453,0.336995125536,0.238377757529,0.35754810507,0.544635635179,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+3.16227766017,0.369776108522,0.109958396394,0.336350287899,0.240182114878,0.358647532411,0.543924498899,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+5.6234132519,0.370598074519,0.108503532969,0.335471645381,0.243547994381,0.360675704227,0.542696954085,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+10,0.372451599591,0.105799135752,0.334704657618,0.249970084048,0.364501374891,0.540630281808,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+17.7827941004,0.376823502275,0.100698139295,0.335574852757,0.262469714013,0.371932031854,0.537317410476,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+31.6227766017,0.387215767303,0.0910828729068,0.342747180898,0.286779441649,0.386795966984,0.532540479682,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+56.234132519,0.410742163415,0.0738068607878,0.366806040672,0.331896483854,0.416883172069,0.527382957064,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+100,0.458460234764,0.0473586622716,0.423265769008,0.407043448137,0.475898113836,0.527633608075,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+177.827941004,0.542112517667,0.0268120263154,0.521627361812,0.5138138188,0.58175483538,0.551254054677,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+316.227766017,0.669619428369,0.0463573376988,0.654221731897,0.640627113999,0.748968310096,0.634660557484,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+562.34132519,0.842563995144,0.0835036011576,0.800059380348,0.769247766735,0.984147172581,0.816801660913,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+1000,1.05496226917,0.157756375258,0.936587919046,0.888241408848,1.28997696096,1.10504278783,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+1778.27941004,1.29096302629,0.278287277641,1.04818688427,0.994771443386,1.65495197437,1.46594180313,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+3162.27766017,1.52211171618,0.420347611475,1.12948611862,1.08563331471,2.03256335715,1.84076407426,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+5623.4132519,1.71822038497,0.552522734963,1.18358054943,1.15622646385,2.36178895983,2.17128556675,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+10000,1.86411493297,0.655834767478,1.21732802823,1.20573206284,2.60873675465,2.42466288614,False,t-1,1688,Rendimiento cupon 0,4Var_Produccion
+1e-06,0.363995615972,0.103130730907,0.339225551082,0.248992562944,0.336577832626,0.531186517236,False,t-1,1688,Rendimiento cupon 0,6Var
+1.77827941004e-06,0.363995615971,0.103130730644,0.339225550665,0.248992563359,0.33657783299,0.531186516871,False,t-1,1688,Rendimiento cupon 0,6Var
+3.16227766017e-06,0.36399561597,0.103130730176,0.339225549923,0.248992564098,0.336577833637,0.531186516221,False,t-1,1688,Rendimiento cupon 0,6Var
+5.6234132519e-06,0.363995615968,0.103130729344,0.339225548605,0.248992565412,0.336577834789,0.531186515065,False,t-1,1688,Rendimiento cupon 0,6Var
+1e-05,0.363995615964,0.103130727864,0.33922554626,0.248992567749,0.336577836836,0.53118651301,False,t-1,1688,Rendimiento cupon 0,6Var
+1.77827941004e-05,0.363995615957,0.103130725233,0.33922554209,0.248992571905,0.336577840477,0.531186509356,False,t-1,1688,Rendimiento cupon 0,6Var
+3.16227766017e-05,0.363995615944,0.103130720554,0.339225534674,0.248992579295,0.336577846951,0.531186502857,False,t-1,1688,Rendimiento cupon 0,6Var
+5.6234132519e-05,0.363995615922,0.103130712234,0.339225521488,0.248992592436,0.336577858463,0.531186491301,False,t-1,1688,Rendimiento cupon 0,6Var
+0.0001,0.363995615883,0.103130697438,0.339225498038,0.248992615805,0.336577878936,0.531186470751,False,t-1,1688,Rendimiento cupon 0,6Var
+0.000177827941004,0.363995615813,0.103130671126,0.339225456339,0.248992657362,0.336577915343,0.531186434208,False,t-1,1688,Rendimiento cupon 0,6Var
+0.000316227766017,0.363995615689,0.103130624336,0.339225382187,0.248992731262,0.336577980084,0.531186369223,False,t-1,1688,Rendimiento cupon 0,6Var
+0.00056234132519,0.363995615471,0.103130541129,0.339225250327,0.248992862682,0.336578095214,0.531186253663,False,t-1,1688,Rendimiento cupon 0,6Var
+0.001,0.36399561509,0.103130393162,0.339225015852,0.248993096391,0.336578299952,0.531186048166,False,t-1,1688,Rendimiento cupon 0,6Var
+0.00177827941004,0.363995614432,0.103130130027,0.339224598918,0.248993512022,0.336578664049,0.531185682739,False,t-1,1688,Rendimiento cupon 0,6Var
+0.00316227766017,0.363995613324,0.103129662071,0.339223857579,0.248994251227,0.336579311565,0.531185032924,False,t-1,1688,Rendimiento cupon 0,6Var
+0.0056234132519,0.363995611548,0.103128829827,0.33922253955,0.248995566043,0.336580463185,0.531183877416,False,t-1,1688,Rendimiento cupon 0,6Var
+0.01,0.363995609011,0.103127349592,0.339220196604,0.248997905114,0.336582511578,0.531181822746,False,t-1,1688,Rendimiento cupon 0,6Var
+0.0177827941004,0.363995606456,0.103124716453,0.339216032967,0.249002067674,0.336586155752,0.531178169429,True,t-1,1688,Rendimiento cupon 0,6Var
+0.0316227766017,0.363995608101,0.103120031256,0.339208637633,0.249009479473,0.336592641032,0.531171674268,False,t-1,1688,Rendimiento cupon 0,6Var
+0.056234132519,0.363995630594,0.103111691003,0.339195514405,0.249022690081,0.336604189232,0.531160128659,False,t-1,1688,Rendimiento cupon 0,6Var
+0.1,0.363995732424,0.103096832336,0.339172265313,0.249046278147,0.336624774337,0.531139611899,False,t-1,1688,Rendimiento cupon 0,6Var
+0.177827941004,0.363996108799,0.103070323062,0.339131198883,0.249088527147,0.336661535777,0.53110317339,False,t-1,1688,Rendimiento cupon 0,6Var
+0.316227766017,0.363997394349,0.103022909687,0.339059045395,0.249164612606,0.336727398402,0.531038520994,False,t-1,1688,Rendimiento cupon 0,6Var
+0.56234132519,0.364001621758,0.102937738145,0.338933490956,0.249302918454,0.336846067108,0.530924010513,False,t-1,1688,Rendimiento cupon 0,6Var
+1,0.36401523669,0.102783592744,0.338718877544,0.249558281472,0.337061958087,0.530721829655,False,t-1,1688,Rendimiento cupon 0,6Var
+1.77827941004,0.364058496007,0.102501121023,0.338364312987,0.250041689473,0.337461111801,0.530366869769,False,t-1,1688,Rendimiento cupon 0,6Var
+3.16227766017,0.364194351895,0.101973150978,0.337817755549,0.25099131478,0.338218296322,0.52975004093,False,t-1,1688,Rendimiento cupon 0,6Var
+5.6234132519,0.364615018446,0.10095748246,0.337102045576,0.252949749839,0.339710050165,0.528698228204,False,t-1,1688,Rendimiento cupon 0,6Var
+10,0.365889419711,0.0989325827579,0.336588667666,0.257204114422,0.342796841307,0.526968055449,False,t-1,1688,Rendimiento cupon 0,6Var
+17.7827941004,0.369607334316,0.0947688362558,0.337804464038,0.266782742039,0.349519883882,0.524322247306,False,t-1,1688,Rendimiento cupon 0,6Var
+31.6227766017,0.379757758994,0.0862136951367,0.345316109812,0.288149942538,0.364651986282,0.520912997342,False,t-1,1688,Rendimiento cupon 0,6Var
+56.234132519,0.404579056744,0.0698814770166,0.369425506782,0.332073544337,0.398218783721,0.518598392134,False,t-1,1688,Rendimiento cupon 0,6Var
+100,0.456394579718,0.0445721134314,0.425379750131,0.409096772116,0.466557309771,0.524544486854,False,t-1,1688,Rendimiento cupon 0,6Var
+177.827941004,0.546612536251,0.0275772632219,0.522974689812,0.518914275535,0.586394101216,0.558167078442,False,t-1,1688,Rendimiento cupon 0,6Var
+316.227766017,0.680283309582,0.0493105814088,0.655191738896,0.645598192239,0.765429518444,0.654913788751,False,t-1,1688,Rendimiento cupon 0,6Var
+562.34132519,0.856192649441,0.0909852890889,0.80114699995,0.769123244704,1.00600245346,0.848497899652,False,t-1,1688,Rendimiento cupon 0,6Var
+1000,1.06829486895,0.171342391416,0.937845140494,0.881475719553,1.31406300894,1.13979560679,False,t-1,1688,Rendimiento cupon 0,6Var
+1778.27941004,1.301120708,0.292810793449,1.04936642387,0.984361252929,1.67927096197,1.49148419322,False,t-1,1688,Rendimiento cupon 0,6Var
+3162.27766017,1.52688243339,0.430470014542,1.13040061839,1.07549034135,2.05284879978,1.84878997404,False,t-1,1688,Rendimiento cupon 0,6Var
+5623.4132519,1.71805084161,0.556944194056,1.18420329757,1.14839251296,2.37558875787,2.16401879806,False,t-1,1688,Rendimiento cupon 0,6Var
+10000,1.86145972453,0.656468629588,1.21771939795,1.20043776421,2.61691922114,2.41076251481,False,t-1,1688,Rendimiento cupon 0,6Var
+1e-06,0.274249238423,0.116377995685,0.123797152972,0.412496483216,0.358941549137,0.201761768368,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+1.77827941004e-06,0.274249238321,0.116377995736,0.123797153226,0.412496484094,0.358941548049,0.201761767916,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+3.16227766017e-06,0.27424923814,0.116377995827,0.123797153678,0.412496485655,0.358941546114,0.201761767112,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+5.6234132519e-06,0.274249237817,0.116377995988,0.123797154481,0.412496488432,0.358941542672,0.201761765682,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+1e-05,0.274249237243,0.116377996275,0.12379715591,0.41249649337,0.358941536552,0.201761763139,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+1.77827941004e-05,0.274249236222,0.116377996786,0.123797158451,0.412496502151,0.358941525668,0.201761758618,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+3.16227766017e-05,0.274249234407,0.116377997694,0.12379716297,0.412496517766,0.358941506314,0.201761750577,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+5.6234132519e-05,0.274249231179,0.116377999308,0.123797171005,0.412496545534,0.358941471897,0.201761736278,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.0001,0.274249225438,0.116378002179,0.123797185294,0.412496594913,0.358941410695,0.201761710852,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.000177827941004,0.27424921523,0.116378007284,0.123797210704,0.412496682722,0.358941301859,0.201761665636,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.000316227766017,0.274249197078,0.116378016363,0.123797255892,0.412496838873,0.35894110832,0.201761585229,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.00056234132519,0.274249164801,0.116378032506,0.123797336253,0.412497116552,0.358940764155,0.201761442244,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.001,0.274249107408,0.11637806121,0.123797479172,0.412497610346,0.358940152136,0.201761187979,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.00177827941004,0.274249005365,0.116378112246,0.123797733368,0.412498488457,0.358939063808,0.201760735828,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.00316227766017,0.27424882396,0.116378202978,0.123798185546,0.412500050004,0.358937128494,0.201759931794,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.0056234132519,0.274248501544,0.116378364247,0.123798990106,0.412502826939,0.358933687084,0.201758502047,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.01,0.27424792875,0.116378650779,0.123800422297,0.412507765318,0.358927567673,0.201755959711,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.0177827941004,0.274246911905,0.11637915953,0.123802973745,0.412516547813,0.358916686843,0.201751439219,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.0316227766017,0.274245109183,0.116380061749,0.123807525513,0.41253216768,0.358897341461,0.201743402076,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.056234132519,0.274241920861,0.116381658313,0.123815665919,0.412559950922,0.358862951901,0.201729114703,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.1,0.274236306204,0.116384472713,0.123830287476,0.412609378641,0.358801835394,0.201703723306,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.177827941004,0.27422649576,0.1163893995,0.123856748645,0.41269734239,0.358693272543,0.201658619464,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.316227766017,0.274209599347,0.116397915309,0.1239052551,0.412853979448,0.358500595109,0.201578567733,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+0.56234132519,0.274181284776,0.116412289974,0.123996082605,0.413133195201,0.358159155895,0.201436705402,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+1,0.274136381713,0.116435461854,0.124171939183,0.413631830059,0.357555765632,0.201185991979,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+1.77827941004,0.274073594539,0.116469344567,0.124529375115,0.414525153556,0.356494762353,0.20074508713,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+3.16227766017,0.274014936354,0.116507808671,0.125302706748,0.416134277338,0.354646077015,0.199976684314,True,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+5.6234132519,0.27407253135,0.116515367597,0.127091604534,0.419058711709,0.351479814587,0.19865999457,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+10,0.274653346875,0.116383617726,0.131451948283,0.424447298268,0.346236929552,0.196477211398,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+17.7827941004,0.277008410135,0.115948530185,0.142203582552,0.434565939574,0.338160285658,0.193103832755,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+31.6227766017,0.284445949248,0.115655517401,0.167273107933,0.453956311154,0.327818361127,0.188736016778,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+56.234132519,0.304565715141,0.119018283028,0.218591400886,0.491465642092,0.322092804088,0.186113013497,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+100,0.353075696635,0.132836410293,0.307037657133,0.562354590105,0.346758334205,0.196152205097,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+177.827941004,0.454699457889,0.156821200862,0.434880267044,0.686493677477,0.45307546491,0.244348422127,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+316.227766017,0.627260494909,0.186183798777,0.590287054686,0.877403895497,0.681917809996,0.359433219458,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+562.34132519,0.864614995069,0.227680782735,0.749084954959,1.12627910109,1.03119486711,0.551901057117,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+1000,1.13789153184,0.292186712747,0.886666784177,1.39734778942,1.45860419168,0.808947362094,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+1778.27941004,1.40576837581,0.375632877746,0.990246035846,1.6451214497,1.89318602854,1.09451998916,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+3162.27766017,1.63212269482,0.459988075148,1.06036425754,1.83952139009,2.26710228806,1.36150284358,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+5623.4132519,1.80047241301,0.529767365031,1.10449993194,1.97500612811,2.54690001024,1.57548358177,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+10000,1.91388894903,0.579795445004,1.13102441602,2.06192117594,2.73546508983,1.72714511432,False,t-1,1685,Bono soberano 10 años (% anual),Solo_rendimiento_anterior
+1e-06,0.281327832962,0.122550066873,0.124573765857,0.412235473976,0.389202108828,0.199299983188,True,t-1,1685,Bono soberano 10 años (% anual),2Var
+1.77827941004e-06,0.28132783341,0.122550067121,0.124573766122,0.4122354747,0.389202109536,0.199299983281,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+3.16227766017e-06,0.281327834205,0.122550067563,0.124573766593,0.412235475986,0.389202110795,0.199299983447,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+5.6234132519e-06,0.281327835621,0.12255006835,0.124573767432,0.412235478275,0.389202113034,0.199299983742,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+1e-05,0.281327838137,0.122550069748,0.124573768923,0.412235482343,0.389202117015,0.199299984266,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+1.77827941004e-05,0.281327842612,0.122550072235,0.124573771574,0.412235489579,0.389202124096,0.199299985198,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+3.16227766017e-05,0.281327850569,0.122550076657,0.12457377629,0.412235502446,0.389202136687,0.199299986855,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+5.6234132519e-05,0.28132786472,0.12255008452,0.124573784675,0.412235525327,0.389202159078,0.199299989802,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.0001,0.281327889885,0.122550098503,0.124573799585,0.412235566016,0.389202198895,0.199299995042,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.000177827941004,0.281327934634,0.122550123368,0.124573826102,0.412235638372,0.3892022697,0.199300004362,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.000316227766017,0.281328014212,0.122550167586,0.124573873258,0.412235767043,0.389202395612,0.199300020934,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.00056234132519,0.281328155725,0.122550246215,0.12457395712,0.412235995855,0.389202619521,0.199300050404,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.001,0.281328407383,0.122550386035,0.124574106273,0.412236402752,0.389203017697,0.199300102812,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.00177827941004,0.281328854926,0.122550634657,0.124574371574,0.412237126338,0.389203725777,0.199300196014,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.00316227766017,0.281329650857,0.122551076724,0.124574843565,0.412238413112,0.389204984981,0.199300361769,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.0056234132519,0.281331066482,0.122551862679,0.124575683562,0.412240701465,0.38920722432,0.19930065658,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.01,0.281333584611,0.122553259807,0.124577179419,0.412244771145,0.38921120688,0.199301181,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.0177827941004,0.281338064925,0.122555742649,0.124579846129,0.412252009274,0.389218290215,0.199302114082,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.0316227766017,0.28134603969,0.122560152644,0.124584609335,0.412264884172,0.389230890256,0.199303774998,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.056234132519,0.281360244801,0.122567978448,0.124593146168,0.412287790343,0.389253308949,0.199306733745,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.1,0.28138558048,0.122581843125,0.124608537145,0.412328558696,0.389293214507,0.199312011573,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.177827941004,0.28143087118,0.122606335052,0.124636569542,0.412401166068,0.389364300424,0.199321448685,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.316227766017,0.281512156897,0.122649374426,0.12468850717,0.41253062889,0.389491097905,0.199338393625,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+0.56234132519,0.281659050769,0.122724298339,0.12478742388,0.412761941891,0.389717796392,0.199369040914,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+1,0.281927603075,0.122852513622,0.124983798574,0.41317671047,0.390124743763,0.199425159494,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+1.77827941004,0.282427891767,0.123065083822,0.125396261182,0.413924998102,0.390860276801,0.199530030986,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+3.16227766017,0.283386784724,0.123396840781,0.126321288163,0.415288808764,0.39220470682,0.199732335149,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+5.6234132519,0.285296068773,0.123855191635,0.128523896875,0.417814828664,0.394704798753,0.200140750801,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+10,0.289254938038,0.124336061438,0.133938237399,0.422603646028,0.399464366901,0.201013501824,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+17.7827941004,0.297661576553,0.124546386425,0.146959879511,0.431943582918,0.408754237852,0.202988605929,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+31.6227766017,0.315190169947,0.124451411843,0.175447212189,0.450594481914,0.427088207803,0.207630777883,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+56.234132519,0.349266929641,0.126059274349,0.228701270763,0.487767586923,0.462128040267,0.218470820613,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+100,0.40861966516,0.134356357217,0.312379976294,0.558116788382,0.52194965292,0.242032243042,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+177.827941004,0.498212619182,0.152585599382,0.425538465189,0.677487960631,0.603067602755,0.286756448155,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+316.227766017,0.612425496161,0.179177635456,0.560988558847,0.853018810927,0.675957286556,0.359737328315,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+562.34132519,0.739659461871,0.217380662959,0.705485132395,1.07650581371,0.707861905602,0.468784995772,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+1000,0.891496010373,0.261876718571,0.841165298894,1.32534493791,0.770505820158,0.628967984534,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+1778.27941004,1.10490841951,0.276174625016,0.952524151646,1.56751683557,1.04915094082,0.850441750019,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+3162.27766017,1.35850680122,0.301035073232,1.03349739606,1.77284413333,1.51532755649,1.112358119,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+5623.4132519,1.59260657833,0.378999411012,1.08712229193,1.92621165573,1.98917801594,1.36791434971,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+10000,1.77320751477,0.469221661922,1.12042530605,2.02978999071,2.36515353066,1.57746123166,False,t-1,1685,Bono soberano 10 años (% anual),2Var
+1e-06,0.271697386534,0.114879749974,0.13166090033,0.381761847013,0.388211385006,0.185155413785,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+1.77827941004e-06,0.271697386065,0.114879750344,0.131660898938,0.381761847044,0.388211384647,0.185155413629,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+3.16227766017e-06,0.27169738523,0.114879751002,0.131660896463,0.381761847099,0.388211384009,0.185155413352,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+5.6234132519e-06,0.271697383747,0.114879752172,0.13166089206,0.381761847196,0.388211382874,0.185155412858,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+1e-05,0.271697381109,0.114879754252,0.131660884232,0.381761847368,0.388211380855,0.185155411981,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+1.77827941004e-05,0.271697376418,0.114879757952,0.13166087031,0.381761847675,0.388211377265,0.18515541042,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+3.16227766017e-05,0.271697368076,0.114879764531,0.131660845554,0.381761848221,0.388211370881,0.185155407646,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+5.6234132519e-05,0.271697353241,0.11487977623,0.131660801532,0.381761849192,0.388211359529,0.185155402711,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.0001,0.271697326861,0.114879797034,0.131660723247,0.381761850919,0.388211339341,0.185155393937,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.000177827941004,0.271697279951,0.114879834029,0.131660584038,0.38176185399,0.388211303441,0.185155378334,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.000316227766017,0.271697196534,0.114879899814,0.131660336493,0.381761859451,0.388211239603,0.185155350588,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.00056234132519,0.271697048201,0.114880016794,0.131659896308,0.381761869167,0.388211126081,0.185155301248,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.001,0.271696784446,0.1148802248,0.131659113604,0.381761886454,0.388210924213,0.185155213514,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.00177827941004,0.271696315484,0.114880594638,0.131657721948,0.381761917228,0.38821056525,0.18515505751,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.00316227766017,0.271695481752,0.114881252141,0.131655247863,0.381761972054,0.388209926959,0.185154780133,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.0056234132519,0.271693999822,0.114882420823,0.131650850358,0.38176206987,0.388208792047,0.185154287011,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.01,0.271691366677,0.114884497349,0.131643037042,0.381762244828,0.388206774319,0.185153410519,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.0177827941004,0.271686690983,0.114888184565,0.131629163884,0.381762559156,0.388203187703,0.185151853189,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.0316227766017,0.271678397703,0.114894724309,0.131604560238,0.381763128252,0.388196814334,0.185149087989,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.056234132519,0.271663717595,0.114906299574,0.131561018868,0.381764172291,0.388185495363,0.18514418386,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.1,0.271637825983,0.11492671232,0.131484255869,0.381766130082,0.388165413405,0.185135504577,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.177827941004,0.271592457945,0.114962471131,0.131349850238,0.381769931169,0.388129848461,0.185120201912,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.316227766017,0.271513906061,0.115024355853,0.131117454561,0.381777698741,0.388067066203,0.18509340474,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+0.56234132519,0.271380895219,0.115129046838,0.130724954647,0.38179468608,0.387956878935,0.185047061215,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+1,0.271165224723,0.115298469788,0.130091755569,0.381834855742,0.387765518843,0.184968768738,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+1.77827941004,0.270846198822,0.115547995765,0.129165400318,0.381937358202,0.387439586817,0.184842449948,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+3.16227766017,0.270474147255,0.115835805158,0.12811849483,0.382215479413,0.386904647015,0.184657967764,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+5.6234132519,0.270377904657,0.115905851383,0.127968234777,0.382999792166,0.386090459613,0.184453132071,True,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+10,0.271690364717,0.114960625236,0.132012155455,0.385237838527,0.385053645681,0.184457819206,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+17.7827941004,0.277189623615,0.111602987095,0.147348586638,0.391499531879,0.384390717144,0.185519658799,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+31.6227766017,0.291668290608,0.105801360176,0.182214245476,0.407970128917,0.386341181772,0.190147606268,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+56.234132519,0.321503189423,0.102368425671,0.238470036116,0.446405060209,0.396864473555,0.204273187812,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+100,0.374240688807,0.108198152302,0.311355179668,0.521059348889,0.426599792567,0.237948434105,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+177.827941004,0.455445577695,0.123374060019,0.399512598895,0.63793419826,0.482848170236,0.301487343389,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+316.227766017,0.562964612092,0.142783946707,0.509451897843,0.79095238714,0.551510365374,0.399943798012,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+562.34132519,0.689000057395,0.170126215087,0.642493998007,0.975747531332,0.604423830965,0.533334869274,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+1000,0.838512019147,0.209509605982,0.782837184213,1.19485827324,0.676070344248,0.700282274887,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+1778.27941004,1.03686019063,0.230507038633,0.907517555671,1.43606771524,0.905412367608,0.898443123989,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+3162.27766017,1.27726761534,0.251249251911,1.00273562496,1.66466614512,1.3225444333,1.11912425797,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+5623.4132519,1.51389631041,0.324531202374,1.06767905623,1.84909657953,1.79705646823,1.34175313764,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+10000,1.70966721799,0.422564454704,1.10871744687,1.97977970858,2.21080511258,1.53936660394,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Inflacion
+1e-06,0.28177162003,0.122225675913,0.125320538479,0.410135089598,0.391752606505,0.199878245538,True,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+1.77827941004e-06,0.281771620373,0.122225676328,0.125320538263,0.410135090314,0.391752607278,0.199878245635,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+3.16227766017e-06,0.281771620982,0.122225677065,0.125320537879,0.410135091588,0.391752608652,0.199878245808,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+5.6234132519e-06,0.281771622065,0.122225678377,0.125320537196,0.410135093853,0.391752611095,0.199878246115,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+1e-05,0.281771623991,0.122225680708,0.125320535982,0.41013509788,0.39175261544,0.199878246661,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+1.77827941004e-05,0.281771627416,0.122225684855,0.125320533823,0.410135105042,0.391752623166,0.199878247633,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+3.16227766017e-05,0.281771633506,0.122225692229,0.125320529983,0.410135117777,0.391752636905,0.19987824936,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+5.6234132519e-05,0.281771644337,0.122225705341,0.125320523156,0.410135140424,0.391752661337,0.199878252432,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.0001,0.281771663597,0.122225728659,0.125320511014,0.410135180697,0.391752704784,0.199878257894,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.000177827941004,0.281771697848,0.122225770124,0.125320489424,0.410135252314,0.391752782045,0.199878267608,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.000316227766017,0.281771758755,0.122225843861,0.125320451034,0.410135379669,0.391752919437,0.199878284882,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.00056234132519,0.281771867069,0.122225974981,0.125320382776,0.410135606143,0.391753163759,0.1998783156,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.001,0.281772059692,0.122226208142,0.125320261425,0.41013600888,0.391753598236,0.199878370228,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.00177827941004,0.281772402261,0.12222662274,0.125320045728,0.410136725071,0.39175437087,0.199878467376,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.00316227766017,0.281773011546,0.122227359926,0.125319662472,0.410137998697,0.391755744867,0.199878640148,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.0056234132519,0.281774095344,0.122228670581,0.125318981928,0.410140263674,0.391758188338,0.199878947435,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.01,0.28177602365,0.122231000446,0.125317774866,0.410144291805,0.391762533893,0.199879494036,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.0177827941004,0.281779455912,0.122235140918,0.125315638285,0.410151456112,0.391770262706,0.199880466544,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.0316227766017,0.281785569532,0.122242495368,0.125311870182,0.410164199931,0.391784010502,0.199882197514,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.056234132519,0.281796473176,0.122255546883,0.125305268466,0.410186873632,0.391808469949,0.199885280656,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.1,0.281815963729,0.122278671627,0.125293841553,0.410227230564,0.391852003672,0.199890779127,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.177827941004,0.281850941613,0.122319527247,0.125274508362,0.410299112546,0.391929538731,0.199900606812,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.316227766017,0.281914144969,0.122391340008,0.12524323833,0.410427305058,0.392067795858,0.199918240631,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+0.56234132519,0.28202969019,0.122516405405,0.125197399996,0.41065642076,0.392314844977,0.199950095028,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+1,0.282245018779,0.122730571,0.125146404618,0.411067474593,0.392757892306,0.2000083036,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+1.77827941004,0.282658471607,0.123085989848,0.125150087972,0.411809752537,0.393557332795,0.200116713124,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+3.16227766017,0.283486639721,0.123641266605,0.125442661344,0.413164689388,0.395014461692,0.200324746462,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+5.6234132519,0.285232216864,0.124407896574,0.126795218485,0.415680270733,0.39771179256,0.20074158568,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+10,0.289080162536,0.125201919182,0.131420244212,0.420465349476,0.402811226638,0.201623829818,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+17.7827941004,0.297661016602,0.125488609585,0.144542138396,0.429835201403,0.412667612383,0.203599114226,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+31.6227766017,0.315926923452,0.125009460542,0.175025306303,0.448608803749,0.431880280263,0.208193303492,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+56.234132519,0.351209665509,0.126106127891,0.231872014739,0.486054518255,0.468087874478,0.218824254563,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+100,0.411679404439,0.134358449365,0.319241575843,0.556689362851,0.529014746452,0.24177193261,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+177.827941004,0.501726214416,0.152811199672,0.435527985973,0.675814713775,0.610409312429,0.285152845488,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+316.227766017,0.615303858932,0.179326835949,0.573228072838,0.850078248875,0.682013893531,0.355895220485,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+562.34132519,0.740661409859,0.217216777504,0.717859566344,1.07179405747,0.711054863306,0.461937152322,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+1000,0.889846915183,0.261792401047,0.851291610184,1.31959943327,0.769910970754,0.618585646525,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+1778.27941004,1.10092059548,0.276394489861,0.959509563692,1.56205600602,1.04551143418,0.83660537802,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+3162.27766017,1.35338902563,0.301052415977,1.03782489852,1.76854114807,1.51052417184,1.09666588409,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+5623.4132519,1.58767015934,0.378561043494,1.08965786411,1.92323219306,1.98466473621,1.35312584397,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+10000,1.76927964754,0.468611885033,1.12187442794,2.02789273342,2.36166722624,1.56568420254,False,t-1,1685,Bono soberano 10 años (% anual),4Var_Produccion
+1e-06,0.277592879214,0.119486035762,0.132930471782,0.394582653553,0.396574200952,0.186284190568,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+1.77827941004e-06,0.277592878493,0.119486036212,0.132930469828,0.394582653213,0.396574200564,0.186284190368,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+3.16227766017e-06,0.277592877212,0.119486037012,0.132930466354,0.394582652607,0.396574199874,0.186284190012,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+5.6234132519e-06,0.277592874933,0.119486038433,0.132930460177,0.39458265153,0.396574198648,0.186284189379,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+1e-05,0.277592870882,0.119486040962,0.132930449191,0.394582649616,0.396574196466,0.186284188254,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+1.77827941004e-05,0.277592863677,0.119486045458,0.132930429656,0.394582646211,0.396574192587,0.186284186254,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+3.16227766017e-05,0.277592850865,0.119486053453,0.132930394917,0.394582640157,0.396574185689,0.186284182696,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+5.6234132519e-05,0.277592828081,0.11948606767,0.132930333142,0.39458262939,0.396574173422,0.186284176369,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.0001,0.277592787565,0.119486092952,0.132930223289,0.394582610245,0.396574151608,0.186284165119,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.000177827941004,0.277592715518,0.119486137911,0.132930027943,0.394582576199,0.396574112818,0.186284145114,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.000316227766017,0.277592587401,0.119486217857,0.132929680571,0.394582515658,0.396574043837,0.186284109538,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.00056234132519,0.277592359581,0.119486360018,0.132929062873,0.394582408003,0.396573921172,0.186284046276,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.001,0.27759195448,0.119486612799,0.132927964516,0.394582216575,0.396573703045,0.186283933783,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.00177827941004,0.27759123418,0.119487062248,0.132926011592,0.394581876205,0.396573315169,0.186283733753,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.00316227766017,0.277589953548,0.119487861287,0.132922539576,0.394581271063,0.396572625469,0.186283378084,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.0056234132519,0.277587677059,0.119489281547,0.132916367976,0.394580195369,0.396571399151,0.186282745739,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.01,0.277583631454,0.119491805095,0.13290540142,0.394578283803,0.396569218922,0.186281621672,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.0177827941004,0.277576445554,0.119496286121,0.132885925973,0.394574888676,0.396565343475,0.186279624091,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.0316227766017,0.277563693298,0.11950423394,0.132851375856,0.394568864377,0.396558456931,0.186276076026,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.056234132519,0.277541099278,0.119518301961,0.132790197315,0.394558193167,0.396546226807,0.186269779821,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.1,0.277501183115,0.119543112154,0.132682229686,0.394539348468,0.396524529026,0.18625862528,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.177827941004,0.277431028716,0.119586579141,0.132492835215,0.394506253195,0.396486104773,0.18623892168,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.316227766017,0.277308881619,0.119661818754,0.132164231081,0.394448712376,0.39641828218,0.18620430084,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+0.56234132519,0.277099855207,0.119789149422,0.131605578944,0.394350518738,0.396299270803,0.186144052342,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+1,0.276753694563,0.119995359678,0.130692208121,0.394188860374,0.396092652352,0.186041057406,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+1.77827941004,0.276216954066,0.120299563532,0.129314219276,0.393941785116,0.395740922913,0.18587088896,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+3.16227766017,0.275500228664,0.120652402599,0.127601132622,0.39362695126,0.395164148469,0.185608682303,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+5.6234132519,0.274908695169,0.120749367278,0.126637864479,0.393443082047,0.394287372631,0.185266461521,True,t-1,1685,Bono soberano 10 años (% anual),6Var
+10,0.275618779114,0.119660064877,0.130065817914,0.394207879415,0.39317174392,0.185029675208,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+17.7827941004,0.280513818343,0.115861984355,0.14542541651,0.398508306903,0.392449171568,0.18567237839,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+31.6227766017,0.294371502961,0.109586598469,0.180461952341,0.41297043865,0.394459231614,0.189594389238,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+56.234132519,0.323572777852,0.106062058031,0.23614357434,0.45021373358,0.405322864975,0.202610938513,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+100,0.376193016717,0.111831929786,0.309633988604,0.524669671739,0.435720152455,0.234748254072,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+177.827941004,0.458359610631,0.12634837677,0.403317865756,0.641231526393,0.492458916226,0.296430134148,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+316.227766017,0.567259065344,0.144853479077,0.521875665666,0.793970504491,0.560357994004,0.392832097214,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+562.34132519,0.693504524914,0.172331697468,0.659359165927,0.979950108265,0.610645153311,0.524063672154,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+1000,0.841370266758,0.212338145054,0.797599024897,1.20019342032,0.678788586436,0.688900035379,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+1778.27941004,1.0371254848,0.232961407896,0.917409855378,1.44013846537,0.905578325311,0.88537529314,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+3162.27766017,1.27534110875,0.25248999077,1.00844972745,1.66623779527,1.32123862981,1.10543828249,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+5623.4132519,1.51091139432,0.324703053439,1.07077424637,1.84894568505,1.79490906588,1.32901657997,False,t-1,1685,Bono soberano 10 años (% anual),6Var
+10000,1.70672674054,0.422262664547,1.11037059045,1.97903609396,2.20854921668,1.52895106108,False,t-1,1685,Bono soberano 10 años (% anual),6Var

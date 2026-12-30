@@ -1,4 +1,4 @@
-"""Selección del bosque por RMSE medio en los bloques de entrenamiento."""
+"""Selección del bosque por RMSE medio en los bloques de entrenamiento y validación."""
 import pandas as pd
 from sklearn.model_selection import GridSearchCV
 
@@ -11,13 +11,16 @@ PARAMETROS = {
 }
 
 
-def optimizar_bosque(modelo, X_train, y_train, folds):
+def optimizar_bosque(modelo, X_train, y_train, X_val, y_val, folds):
     busqueda = GridSearchCV(
         estimator=modelo, param_grid=PARAMETROS,
         scoring='neg_root_mean_squared_error', cv=folds,
-        n_jobs=4, refit=True, error_score='raise',
+        n_jobs=4, refit=False, error_score='raise',
     )
-    busqueda.fit(X_train, y_train)
+    # Los índices de los folds siguen el orden cronológico de ambas muestras.
+    X_cv = pd.concat([X_train, X_val], ignore_index=True)
+    y_cv = pd.concat([y_train, y_val], ignore_index=True)
+    busqueda.fit(X_cv, y_cv)
     # Convertir la puntuación negativa de scikit-learn en RMSE positivo.
     resultados = busqueda.cv_results_
     tabla = pd.DataFrame(resultados['params'])
@@ -29,4 +32,6 @@ def optimizar_bosque(modelo, X_train, y_train, folds):
         tabla[f'RMSE_fold_{i + 1}'] = -resultados[f'split{i}_test_score']
     print('Mejores hiperparámetros:', busqueda.best_params_)
     print('Mejor RMSE de validación cruzada:', -busqueda.best_score_, flush=True)
-    return busqueda.best_estimator_, tabla
+    # El modelo que se puntúa en validación se ajusta solo con train.
+    elegido = modelo.set_params(**busqueda.best_params_)
+    return elegido.fit(X_train, y_train), tabla
